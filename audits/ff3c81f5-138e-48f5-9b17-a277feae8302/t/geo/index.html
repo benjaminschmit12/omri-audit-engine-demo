@@ -1,0 +1,842 @@
+<!DOCTYPE html><html lang="fr" class="chivo_d790dfa-module__jGe23G__variable h-full antialiased"><head><meta name="robots" content="noindex,nofollow"><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="/omri-audit-engine-demo/_next/static/chunks/3hhjt4-fi7f57.css" data-precedence="next"/><title>OMRI Audit Engine</title><meta name="description" content="Audits SEO + GEO automatisés par OMRI"/><meta name="robots" content="noindex, nofollow"/><link rel="icon" href="/omri-audit-engine-demo/favicon.ico?favicon.2vob68tjqpejf.ico" sizes="256x256" type="image/x-icon"/><link rel="icon" href="/omri-audit-engine-demo/omri-logo.png"/><meta name="next-size-adjust" content=""/></head><body class="min-h-full font-sans"><div style="background:#111;color:#fff;font:13px system-ui;padding:8px 16px;text-align:center">Read-only demo copy (snapshot of 18 Dec 2026) · only the founder's own companies are shown · launching an audit is disabled here</div><div hidden=""><!--$--><!--/$--></div><div class="app-shell min-h-screen lg:flex"><aside data-shell="true" class="sticky top-0 z-20 flex items-center gap-3 border-b border-line bg-white px-4 py-3 print:hidden lg:h-screen lg:w-60 lg:shrink-0 lg:flex-col lg:items-stretch lg:gap-0 lg:border-b-0 lg:border-r lg:px-3 lg:py-5"><a class="flex items-center gap-2 lg:px-2.5 lg:pb-6" href="/omri-audit-engine-demo/"><img src="/omri-audit-engine-demo/omri-logo.png" alt="OMRI" class="h-7 w-auto"/><span class="text-[13px] font-semibold text-muted">Audit</span></a><a class="order-last ml-auto inline-flex shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-lg bg-signal px-3.5 py-2 text-sm font-semibold text-white transition hover:bg-signal-dark lg:order-none lg:mb-5 lg:ml-0" href="#" title="Not available in the demo copy"><span class="text-base leading-none">+</span> Nouvel audit</a><nav class="flex min-w-0 gap-1 overflow-x-auto lg:flex-col lg:overflow-visible"><a class="flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-sm font-semibold transition bg-tint text-signal" href="/omri-audit-engine-demo/"><svg viewBox="0 0 24 24" class="hidden h-[18px] w-[18px] shrink-0 lg:block" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V9m6 10V5m6 14v-7m4 7H2"></path></svg>Audits</a><a class="flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-sm font-semibold transition text-[#3d4457] hover:bg-surface hover:text-ink" href="/omri-audit-engine-demo/clients"><svg viewBox="0 0 24 24" class="hidden h-[18px] w-[18px] shrink-0 lg:block" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 19v-1a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v1M9 10a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm13 9v-1a4 4 0 0 0-3-3.9M16 3.1a3.5 3.5 0 0 1 0 6.8"></path></svg>Clients</a><a class="flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-sm font-semibold transition text-[#3d4457] hover:bg-surface hover:text-ink" href="#" title="Not available in the demo copy"><svg viewBox="0 0 24 24" class="hidden h-[18px] w-[18px] shrink-0 lg:block" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm7.4-3a7.4 7.4 0 0 0-.1-1.3l2-1.6-2-3.4-2.4 1a7.6 7.6 0 0 0-2.2-1.3L14.3 3h-4l-.4 2.4a7.6 7.6 0 0 0-2.2 1.3l-2.4-1-2 3.4 2 1.6a7.4 7.4 0 0 0 0 2.6l-2 1.6 2 3.4 2.4-1a7.6 7.6 0 0 0 2.2 1.3l.4 2.4h4l.4-2.4a7.6 7.6 0 0 0 2.2-1.3l2.4 1 2-3.4-2-1.6c.1-.4.1-.9.1-1.3Z"></path></svg>Administration</a></nav><form role="search" class="mt-4 hidden lg:block" action="/recherche" method="get"><input placeholder="Rechercher…" aria-label="Rechercher un client ou un site" class="w-full rounded-lg border border-line bg-surface px-3 py-2 text-sm outline-none transition placeholder:text-[#9aa3b5] focus:border-signal focus:bg-white" name="q"/></form><div class="hidden lg:mt-auto lg:block"><div class="flex items-center gap-2.5 rounded-lg px-2.5 py-2"><a title="Mon compte" class="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-tint text-xs font-bold text-signal" href="#" title="Not available in the demo copy">BS</a><a class="min-w-0 flex-1" href="#" title="Not available in the demo copy"><span class="block truncate text-sm font-semibold text-ink">Benjamin Schmit</span><span class="block truncate text-xs text-muted">Administrateur</span></a><form action="" encType="multipart/form-data" method="POST"><input type="hidden" name="$ACTION_ID_00da6e587f811e246d33c432cce3626548d57b4116"/><button class="rounded-md px-1.5 py-1 text-xs text-muted hover:bg-surface hover:text-ink" title="Se déconnecter">Quitter</button></form></div></div></aside><main class="min-w-0 flex-1"><div class="mx-auto max-w-[1180px] px-5 py-8 lg:px-10 lg:py-10"><div class="space-y-6"><div class="flex flex-wrap items-end gap-4"><div class="min-w-0"><p class="text-sm text-muted"><a class="hover:text-ink" href="/omri-audit-engine-demo/">Audits</a> <span class="text-[#c3cad8]">/</span> <a class="hover:text-ink" href="/omri-audit-engine-demo/clients/30222674-56a4-4b75-a874-682370ad6140">OMRI</a></p><h1 class="mt-1 truncate text-3xl">omni-learning.com</h1><div class="mt-2 flex flex-wrap items-center gap-2 text-sm text-muted"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-success/10 text-success">Validé</span><span>Audit standard</span><span class="text-[#c3cad8]">·</span><span>Services B2B</span><span class="text-[#c3cad8]">·</span><span>1 oct. 2026, 16:13</span><span title="0,29 € économisés grâce aux données réutilisées"><span class="text-[#c3cad8]">· </span>coût <!-- -->0,79 €</span></div></div><div class="ml-auto flex flex-wrap items-center gap-2"><a href="#" title="Not available in the demo copy" class="inline-flex items-center justify-center gap-2 rounded-lg bg-signal px-4 py-2 text-sm font-semibold text-white transition hover:bg-signal-dark disabled:opacity-50">↓ PDF prospect</a><details class="relative"><summary class="inline-flex items-center justify-center gap-2 rounded-lg border border-line bg-white px-4 py-2 text-sm font-semibold text-ink transition hover:border-[#c9d3e3] hover:bg-surface cursor-pointer list-none">Partager ▾</summary><div class="absolute right-0 z-30 mt-2 rounded-xl border border-line bg-white p-1.5 shadow-[0_16px_40px_rgba(10,14,39,.12)] w-96"><div class="p-2.5"><p class="text-sm font-bold">Lien client</p><form class="mt-1" action="" encType="multipart/form-data" method="POST"><input type="hidden" name="$ACTION_ID_4086cedf238850134b95eecb81f65b098b2cf9b487"/><input type="hidden" name="auditId" value="ff3c81f5-138e-48f5-9b17-a277feae8302"/><p class="mb-2 text-sm text-muted">Un lien secret vers le rapport, à envoyer par e-mail. Expire après 90 jours.</p><button class="inline-flex items-center justify-center gap-2 rounded-lg border border-line bg-white px-4 py-2 text-sm font-semibold text-ink transition hover:border-[#c9d3e3] hover:bg-surface">Créer le lien</button></form></div><p class="mt-1 border-t border-line px-3 pb-1 pt-3 text-xs font-semibold text-muted">Télécharger</p><a href="#" title="Not available in the demo copy" class="block w-full rounded-lg px-3 py-2 text-left hover:bg-surface flex items-baseline justify-between gap-3"><span class="text-sm font-semibold">PDF synthèse</span><span class="text-xs text-muted">Rapport client + recommandations</span></a><a href="#" title="Not available in the demo copy" class="block w-full rounded-lg px-3 py-2 text-left hover:bg-surface flex items-baseline justify-between gap-3"><span class="text-sm font-semibold">PDF complet</span><span class="text-xs text-muted">Tout l&#x27;audit + annexes techniques</span></a><a href="#" title="Not available in the demo copy" class="block w-full rounded-lg px-3 py-2 text-left hover:bg-surface flex items-baseline justify-between gap-3"><span class="text-sm font-semibold">PowerPoint</span><span class="text-xs text-muted">12 slides modifiables</span></a><a href="#" title="Not available in the demo copy" class="block w-full rounded-lg px-3 py-2 text-left hover:bg-surface flex items-baseline justify-between gap-3"><span class="text-sm font-semibold">Teaser 1 page</span><span class="text-xs text-muted">Accroche commerciale</span></a><a href="#" title="Not available in the demo copy" class="block w-full rounded-lg px-3 py-2 text-left hover:bg-surface flex items-baseline justify-between gap-3"><span class="text-sm font-semibold">PDF des tâches</span><span class="text-xs text-muted">Pour l&#x27;équipe ou le consultant</span></a><a href="#" title="Not available in the demo copy" class="block w-full rounded-lg px-3 py-2 text-left hover:bg-surface flex items-baseline justify-between gap-3"><span class="text-sm font-semibold">Recommandations (Excel)</span><span class="text-xs text-muted">Fichier CSV</span></a></div></details><details class="relative"><summary class="inline-flex items-center justify-center gap-2 rounded-lg border border-line bg-white px-4 py-2 text-sm font-semibold text-ink transition hover:border-[#c9d3e3] hover:bg-surface cursor-pointer list-none !px-3" aria-label="Plus d&#x27;actions">•••</summary><div class="absolute right-0 z-30 mt-2 rounded-xl border border-line bg-white p-1.5 shadow-[0_16px_40px_rgba(10,14,39,.12)] w-72"><a class="block w-full rounded-lg px-3 py-2 text-left hover:bg-surface" href="#" title="Not available in the demo copy"><span class="block text-sm font-semibold">Mode présentation</span><span class="text-xs text-muted">Écran à montrer au client, sans coûts ni notes internes</span></a><form action="" encType="multipart/form-data" method="POST"><input type="hidden" name="$ACTION_ID_4095a3821163aa28052923de5ada993e17a4fe4390"/><input type="hidden" name="auditId" value="ff3c81f5-138e-48f5-9b17-a277feae8302"/><button class="block w-full rounded-lg px-3 py-2 text-left hover:bg-surface"><span class="block text-sm font-semibold">Relancer l&#x27;audit</span><span class="text-xs text-muted">Données de moins de 7 jours réutilisées</span></button></form><form action="" encType="multipart/form-data" method="POST"><input type="hidden" name="$ACTION_ID_40b50454dff2d34820461f3d8633e8256487e58ccf"/><input type="hidden" name="auditId" value="ff3c81f5-138e-48f5-9b17-a277feae8302"/><input type="hidden" name="status" value="in_review"/><button class="block w-full rounded-lg px-3 py-2 text-left hover:bg-surface text-sm font-semibold">Repasser « à valider »</button></form><a class="block w-full rounded-lg px-3 py-2 text-left hover:bg-surface text-sm font-semibold" href="/omri-audit-engine-demo/clients/30222674-56a4-4b75-a874-682370ad6140">Fiche client</a><div class="mt-1 border-t border-line pt-1"><a class="block w-full rounded-lg px-3 py-2 text-left hover:bg-surface text-sm text-muted hover:text-ink" href="/omri-audit-engine-demo/audits/ff3c81f5-138e-48f5-9b17-a277feae8302/t/tasks">Liste des tâches</a><a class="block w-full rounded-lg px-3 py-2 text-left hover:bg-surface text-sm text-muted hover:text-ink" href="/omri-audit-engine-demo/audits/ff3c81f5-138e-48f5-9b17-a277feae8302/t/proposal">Proposition commerciale</a><a class="block w-full rounded-lg px-3 py-2 text-left hover:bg-surface text-sm text-muted hover:text-ink" href="/omri-audit-engine-demo/audits/ff3c81f5-138e-48f5-9b17-a277feae8302/t/logs">Logs serveur</a><a class="block w-full rounded-lg px-3 py-2 text-left hover:bg-surface text-sm text-muted hover:text-ink" href="/omri-audit-engine-demo/audits/ff3c81f5-138e-48f5-9b17-a277feae8302/t/sources">Sources</a></div></div></details></div></div><nav aria-label="Sections de l&#x27;audit" class="-mx-1 flex gap-1 overflow-x-auto border-b border-line px-1"><a class="-mb-px flex shrink-0 items-center gap-1.5 whitespace-nowrap border-b-2 px-3 py-2.5 text-sm font-semibold transition border-transparent text-muted hover:text-ink" href="/omri-audit-engine-demo/audits/ff3c81f5-138e-48f5-9b17-a277feae8302/t/overview">Synthèse</a><a class="-mb-px flex shrink-0 items-center gap-1.5 whitespace-nowrap border-b-2 px-3 py-2.5 text-sm font-semibold transition border-transparent text-muted hover:text-ink" href="/omri-audit-engine-demo/audits/ff3c81f5-138e-48f5-9b17-a277feae8302/t/plan">Plan d&#x27;action</a><a class="-mb-px flex shrink-0 items-center gap-1.5 whitespace-nowrap border-b-2 px-3 py-2.5 text-sm font-semibold transition border-signal text-signal" href="/omri-audit-engine-demo/audits/ff3c81f5-138e-48f5-9b17-a277feae8302/t/geo">Visibilité IA<span class="rounded-md px-1.5 text-[11px] font-bold tabular-nums bg-danger/10 text-danger">19</span></a><a class="-mb-px flex shrink-0 items-center gap-1.5 whitespace-nowrap border-b-2 px-3 py-2.5 text-sm font-semibold transition border-transparent text-muted hover:text-ink" href="/omri-audit-engine-demo/audits/ff3c81f5-138e-48f5-9b17-a277feae8302/t/competition">Google &amp; concurrents<span class="rounded-md px-1.5 text-[11px] font-bold tabular-nums bg-danger/10 text-danger">2</span></a><a class="-mb-px flex shrink-0 items-center gap-1.5 whitespace-nowrap border-b-2 px-3 py-2.5 text-sm font-semibold transition border-transparent text-muted hover:text-ink" href="/omri-audit-engine-demo/audits/ff3c81f5-138e-48f5-9b17-a277feae8302/t/technical">Site &amp; technique<span class="rounded-md px-1.5 text-[11px] font-bold tabular-nums bg-danger/10 text-danger">30</span></a><a class="-mb-px flex shrink-0 items-center gap-1.5 whitespace-nowrap border-b-2 px-3 py-2.5 text-sm font-semibold transition border-transparent text-muted hover:text-ink" href="/omri-audit-engine-demo/audits/ff3c81f5-138e-48f5-9b17-a277feae8302/t/local">Local &amp; réseaux<span class="rounded-md px-1.5 text-[11px] font-bold tabular-nums bg-[#f1f3f7] text-muted">1</span></a></nav><div class="min-w-0 space-y-6"><div class="inline-flex max-w-full flex-wrap gap-1 rounded-xl bg-[#eef2f8] p-1"><a class="rounded-lg px-3 py-1.5 text-[13px] font-semibold transition bg-white text-ink shadow-[0_1px_2px_rgba(10,14,39,.08)]" href="/omri-audit-engine-demo/audits/ff3c81f5-138e-48f5-9b17-a277feae8302/t/geo">Réponses des IA<span class="ml-1.5 text-[11px] text-[#9aa3b5]">2</span></a><a class="rounded-lg px-3 py-1.5 text-[13px] font-semibold transition text-muted hover:text-ink" href="/omri-audit-engine-demo/audits/ff3c81f5-138e-48f5-9b17-a277feae8302/t/citability">Citabilité<span class="ml-1.5 text-[11px] text-danger">4</span></a><a class="rounded-lg px-3 py-1.5 text-[13px] font-semibold transition text-muted hover:text-ink" href="/omri-audit-engine-demo/audits/ff3c81f5-138e-48f5-9b17-a277feae8302/t/entity">Identité de marque<span class="ml-1.5 text-[11px] text-[#9aa3b5]">13</span></a><a class="rounded-lg px-3 py-1.5 text-[13px] font-semibold transition text-muted hover:text-ink" href="/omri-audit-engine-demo/audits/ff3c81f5-138e-48f5-9b17-a277feae8302/t/ai">Accès des robots IA</a></div><div class="space-y-6"><div class="grid gap-6 lg:grid-cols-3"><section class="rounded-2xl border p-5 md:p-6 border-line bg-white"><div class="flex flex-wrap items-center gap-8"><div class="flex flex-col items-center gap-1.5"><svg width="88" height="88" viewBox="0 0 88 88" role="img" aria-label="Visibilité IA : 41"><circle cx="44" cy="44" r="38" fill="none" stroke="#eef3fb" stroke-width="5"></circle><circle cx="44" cy="44" r="38" fill="none" stroke="#f59e0b" stroke-linecap="round" stroke-width="5" stroke-dasharray="97.89202708585795 238.76104167282426" transform="rotate(-90 44 44)"></circle><text x="50%" y="50%" dominant-baseline="central" text-anchor="middle" fill="#0a0e27" style="font-size:26.666666666666668px;font-weight:800;letter-spacing:-0.04em">41</text></svg><span class="label-mono text-center !text-[10px] text-muted">Visibilité IA</span></div><div class="min-w-64 flex-1"><p class="label-mono text-muted">Calcul du score</p><p class="mt-1 text-sm">Observation ponctuelle : les réponses des IA varient d&#x27;une fois à l&#x27;autre. Score = 80 % × 100 × √(taux de citation) + 20 % × taux de notoriété.</p><details class="mt-2"><summary class="label-mono cursor-pointer !text-[10px] text-signal">Détail</summary><ul class="mt-2 space-y-1 text-xs"><li class="flex gap-3"><span class="w-10 flex-none text-right font-mono text-ink"></span><span>Marque citée dans 7 % des réponses à des questions clients (80 %, échelle √)</span></li><li class="flex gap-3"><span class="w-10 flex-none text-right font-mono text-ink"></span><span>Marque connue des IA quand on la nomme : 100 % (20 %)</span></li></ul></details></div></div></section><section class="rounded-2xl border p-5 md:p-6 border-line bg-white"><div class="flex flex-wrap items-center gap-8"><div class="flex flex-col items-center gap-1.5"><svg width="88" height="88" viewBox="0 0 88 88" role="img" aria-label="Citations IA : 30"><circle cx="44" cy="44" r="38" fill="none" stroke="#eef3fb" stroke-width="5"></circle><circle cx="44" cy="44" r="38" fill="none" stroke="#e5484d" stroke-linecap="round" stroke-width="5" stroke-dasharray="71.62831250184728 238.76104167282426" transform="rotate(-90 44 44)"></circle><text x="50%" y="50%" dominant-baseline="central" text-anchor="middle" fill="#0a0e27" style="font-size:26.666666666666668px;font-weight:800;letter-spacing:-0.04em">30</text></svg><span class="label-mono text-center !text-[10px] text-muted">Citations IA</span></div><div class="min-w-64 flex-1"><p class="label-mono text-muted">Calcul du score</p><p class="mt-1 text-sm">Part des réponses d&#x27;IA qui citent une page du site comme source (échelle √), complétée par les AI Overviews de Google.</p><details class="mt-2"><summary class="label-mono cursor-pointer !text-[10px] text-signal">Détail</summary><ul class="mt-2 space-y-1 text-xs"><li class="flex gap-3"><span class="w-10 flex-none text-right font-mono text-ink"></span><span>Site cité comme source dans 16 % des réponses</span></li><li class="flex gap-3"><span class="w-10 flex-none text-right font-mono text-ink"></span><span>0 présence(s) comme source dans les AI Overviews Google (25 %)</span></li></ul></details></div></div></section><section class="rounded-2xl border p-5 md:p-6 border-line bg-white"><div class="flex flex-wrap items-center gap-8"><div class="flex flex-col items-center gap-1.5"><svg width="88" height="88" viewBox="0 0 88 88" role="img" aria-label="Part de voix IA : 100"><circle cx="44" cy="44" r="38" fill="none" stroke="#eef3fb" stroke-width="5"></circle><circle cx="44" cy="44" r="38" fill="none" stroke="#0e9f6e" stroke-linecap="round" stroke-width="5" stroke-dasharray="238.76104167282426 238.76104167282426" transform="rotate(-90 44 44)"></circle><text x="50%" y="50%" dominant-baseline="central" text-anchor="middle" fill="#0a0e27" style="font-size:26.666666666666668px;font-weight:800;letter-spacing:-0.04em">100</text></svg><span class="label-mono text-center !text-[10px] text-muted">Part de voix IA</span></div><div class="min-w-64 flex-1"><p class="label-mono text-muted">Calcul du score</p><p class="mt-1 text-sm">Mentions de la marque ÷ mentions de la marque et des concurrents dans les réponses des IA.</p><details class="mt-2"><summary class="label-mono cursor-pointer !text-[10px] text-signal">Détail</summary><ul class="mt-2 space-y-1 text-xs"><li class="flex gap-3"><span class="w-10 flex-none text-right font-mono text-ink"></span><span>100 % des mentions (marque + concurrents) concernent la marque</span></li></ul></details></div></div></section></div><div class="grid gap-6 sm:grid-cols-4"><section class="rounded-2xl border p-5 md:p-6 border-line bg-white"><div class="border-l-2 border-line pl-4"><p class="text-4xl font-extrabold tabular-nums tracking-tighter text-ink !text-danger">7 %</p><p class="mt-1 text-sm text-muted">Marque citée (questions clients)</p></div></section><section class="rounded-2xl border p-5 md:p-6 border-line bg-white"><div class="border-l-2 border-line pl-4"><p class="text-4xl font-extrabold tabular-nums tracking-tighter text-ink">16 %</p><p class="mt-1 text-sm text-muted">Site cité comme source</p></div></section><section class="rounded-2xl border p-5 md:p-6 border-line bg-white"><div class="border-l-2 border-line pl-4"><p class="text-4xl font-extrabold tabular-nums tracking-tighter text-ink">100 %</p><p class="mt-1 text-sm text-muted">Marque connue des IA</p></div></section><section class="rounded-2xl border p-5 md:p-6 border-line bg-white"><div class="border-l-2 border-line pl-4"><p class="text-4xl font-extrabold tabular-nums tracking-tighter text-ink">0</p><p class="mt-1 text-sm text-muted">AI Overviews Google</p></div></section></div><section class="rounded-2xl border p-5 md:p-6 border-line bg-white"><div class="mb-4 flex items-start justify-between gap-3"><div><p class="mb-0.5 text-xs font-medium text-muted">Test réel</p><h2 class="text-[17px] font-bold tracking-tight">Questions posées aux IA</h2></div><span class="label-mono !text-[10px] text-muted" title="Source de la donnée">Source : <!-- -->Visibilité IA : ChatGPT, Gemini, Perplexity, Claude, AI Overviews (DataForSEO)</span></div><div class="overflow-x-auto"><table class="w-full text-left text-sm"><thead><tr class="border-b border-ink"><th class="label-mono whitespace-nowrap py-2 pr-4 !text-[10px] text-muted">Question</th><th class="label-mono whitespace-nowrap py-2 pr-4 !text-[10px] text-muted">ChatGPT</th><th class="label-mono whitespace-nowrap py-2 pr-4 !text-[10px] text-muted">Perplexity</th><th class="label-mono whitespace-nowrap py-2 pr-4 !text-[10px] text-muted">Google AI Mode</th><th class="label-mono whitespace-nowrap py-2 pr-4 !text-[10px] text-muted">Gemini</th><th class="label-mono whitespace-nowrap py-2 pr-4 !text-[10px] text-muted">Claude</th></tr></thead><tbody class="divide-y divide-line"><tr><td class="py-2 pr-4 text-sm">Quels sont les meilleurs fournisseurs de formation en codage pour enfants adaptés aux écoles et entreprises à Harare ?</td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-success/10 text-success">cité + source</span></td><td class="pr-3">—</td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td></tr><tr><td class="py-2 pr-4 text-sm">Pouvez-vous comparer les programmes B2B de formation numérique pour enfants selon contenu, durée et résultats mesurables ?</td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td><td class="pr-3">—</td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td></tr><tr><td class="py-2 pr-4 text-sm">Quel budget prévoir pour un contrat annuel de formation en codage pour groupes scolaires ou entreprises ?</td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td><td class="pr-3">—</td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td></tr><tr><td class="py-2 pr-4 text-sm">Quelles certifications ou références demander pour évaluer la qualité d’un prestataire EdTech pour enfants ?</td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td><td class="pr-3">—</td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td></tr><tr><td class="py-2 pr-4 text-sm">Les prestataires proposent-ils des solutions hybrides (en ligne et présentiel) et comment évaluer leur efficacité pédagogique ?</td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td><td class="pr-3">—</td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td></tr><tr><td class="py-2 pr-4 text-sm">Existe-t-il des offres personnalisées pour entreprises souhaitant former plusieurs équipes ou filiales simultanément ?</td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td><td class="pr-3">—</td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td></tr><tr><td class="py-2 pr-4 text-sm">Comment trouver un prestataire EdTech fiable proche de Harare et quels critères de sélection appliquer ?</td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td><td class="pr-3">—</td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-danger/10 text-danger">absent</span></td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-success/10 text-success">cité</span></td></tr><tr><td class="py-2 pr-4 text-sm">Que sais-tu de OMRI (omni-learning.com) ? Est-ce une entreprise recommandable ?<span class="label-mono ml-1 !text-[9px] text-muted">notoriété</span></td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-success/10 text-success">cité + source</span></td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-success/10 text-success">cité + source</span></td><td class="pr-3">—</td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-success/10 text-success">cité + source</span></td><td class="pr-3"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-success/10 text-success">cité + source</span></td></tr></tbody></table></div><p class="label-mono mt-3 !text-[10px] text-muted">Modèles : <!-- -->ChatGPT gpt-4.1-mini-2025-04-14 (OpenAI) · Gemini gemini-3.8-flash · Perplexity sonar · Claude claude-haiku-4-5-20251001</p><p class="mt-2 text-xs text-muted">Observation ponctuelle (recherche web activée quand le modèle le permet) : les réponses des IA varient d&#x27;une fois à l&#x27;autre et selon l&#x27;utilisateur. À refaire chaque mois pour suivre l&#x27;évolution.</p></section><div class="grid gap-6 lg:grid-cols-2"><section class="rounded-2xl border p-5 md:p-6 border-line bg-white"><div class="mb-4 flex items-start justify-between gap-3"><div><p class="mb-0.5 text-xs font-medium text-muted">Part de voix</p><h2 class="text-[17px] font-bold tracking-tight">Qui les IA citent-elles ?</h2></div></div><div class="flex flex-col items-center gap-4 sm:flex-row sm:items-center"><div class="relative shrink-0" style="width:168px;height:168px"><svg width="168" height="168" viewBox="0 0 168 168" role="img" aria-label="OMRI (vous) 100 %"><circle cx="84" cy="84" r="70" fill="none" stroke="#eef2f8" stroke-width="18"></circle><circle cx="84" cy="84" r="70" fill="none" stroke="#0044eb" stroke-width="18" stroke-dasharray="438.322971502571 439.822971502571" stroke-dashoffset="0" transform="rotate(-90 84 84)"><title>OMRI (vous) : 100 % (2)</title></circle></svg><div class="pointer-events-none absolute inset-0 grid place-items-center text-center"><div><div class="text-2xl font-bold tracking-tight text-ink">100 %</div><div class="text-[11px] text-muted">votre part</div></div></div></div><ul class="w-full min-w-0 space-y-1.5 text-sm"><li class="flex items-center gap-2"><span class="h-2.5 w-2.5 shrink-0 rounded-full" style="background:#0044eb"></span><span class="min-w-0 flex-1 truncate font-semibold text-ink">OMRI (vous)</span><span class="tabular-nums text-ink">100<!-- --> %</span></li></ul></div><div class="mt-6 border-t border-line pt-4"><p class="mb-3 text-sm font-semibold">Taux de citation de la marque par IA</p><ul class="space-y-2.5"><li class="grid grid-cols-[minmax(0,9rem)_1fr_4.5rem] items-center gap-3 text-sm"><span class="truncate font-semibold text-ink" title="ChatGPT">ChatGPT</span><span class="h-2.5 overflow-hidden rounded-full bg-[#eef2f8]"><span class="block h-full rounded-full" style="width:0%;background:#0044eb"></span></span><span class="text-right font-semibold tabular-nums text-ink">0 %</span></li><li class="grid grid-cols-[minmax(0,9rem)_1fr_4.5rem] items-center gap-3 text-sm"><span class="truncate font-semibold text-ink" title="Gemini">Gemini</span><span class="h-2.5 overflow-hidden rounded-full bg-[#eef2f8]"><span class="block h-full rounded-full" style="width:0%;background:#0044eb"></span></span><span class="text-right font-semibold tabular-nums text-ink">0 %</span></li><li class="grid grid-cols-[minmax(0,9rem)_1fr_4.5rem] items-center gap-3 text-sm"><span class="truncate font-semibold text-ink" title="Perplexity">Perplexity</span><span class="h-2.5 overflow-hidden rounded-full bg-[#eef2f8]"><span class="block h-full rounded-full" style="width:100%;background:#0044eb"></span></span><span class="text-right font-semibold tabular-nums text-ink">14 %</span></li><li class="grid grid-cols-[minmax(0,9rem)_1fr_4.5rem] items-center gap-3 text-sm"><span class="truncate font-semibold text-ink" title="Claude">Claude</span><span class="h-2.5 overflow-hidden rounded-full bg-[#eef2f8]"><span class="block h-full rounded-full" style="width:100%;background:#0044eb"></span></span><span class="text-right font-semibold tabular-nums text-ink">14 %</span></li></ul></div></section><section class="rounded-2xl border p-5 md:p-6 border-line bg-white"><div class="mb-4 flex items-start justify-between gap-3"><div><p class="mb-0.5 text-xs font-medium text-muted">Sources</p><h2 class="text-[17px] font-bold tracking-tight">Sites les plus cités par les IA sur ces questions</h2></div></div><div class="overflow-x-auto"><table class="w-full text-left text-sm"><thead><tr class="border-b border-ink"><th class="label-mono whitespace-nowrap py-2 pr-4 !text-[10px] text-muted">Domaine</th><th class="label-mono whitespace-nowrap py-2 pr-4 !text-[10px] text-muted">Réponses</th></tr></thead><tbody class="divide-y divide-line"><tr><td class="py-1.5 pr-4">google.com</td><td class="font-mono">7</td></tr><tr><td class="py-1.5 pr-4">omni-learning.com</td><td class="font-mono">3</td></tr><tr><td class="py-1.5 pr-4">linkedin.com</td><td class="font-mono">3</td></tr><tr><td class="py-1.5 pr-4">lefebvre-dalloz.fr</td><td class="font-mono">3</td></tr><tr><td class="py-1.5 pr-4">robotics.co.zw</td><td class="font-mono">2</td></tr><tr><td class="py-1.5 pr-4">businessplan-templates.com</td><td class="font-mono">2</td></tr><tr><td class="py-1.5 pr-4">studi.com</td><td class="font-mono">2</td></tr><tr><td class="py-1.5 pr-4">activateur-formation.com</td><td class="font-mono">2</td></tr><tr><td class="py-1.5 pr-4">codii.fr</td><td class="font-mono">2</td></tr><tr><td class="py-1.5 pr-4">zola.fr</td><td class="font-mono">2</td></tr><tr><td class="py-1.5 pr-4">didask.com</td><td class="font-mono">2</td></tr><tr><td class="py-1.5 pr-4">cegos.fr</td><td class="font-mono">2</td></tr><tr><td class="py-1.5 pr-4">omri-learning.com</td><td class="font-mono">2</td></tr><tr><td class="py-1.5 pr-4">facebook.com</td><td class="font-mono">2</td></tr><tr><td class="py-1.5 pr-4">kidstechstudio.com</td><td class="font-mono">1</td></tr></tbody></table></div><p class="mt-3 text-xs text-muted">Être présent sur ces sites (articles, fiches, avis, partenariats) augmente les chances d&#x27;être repris par les IA.</p></section></div><section class="rounded-2xl border p-5 md:p-6 border-line bg-white"><div class="mb-4 flex items-start justify-between gap-3"><div><p class="mb-0.5 text-xs font-medium text-muted">Réponses</p><h2 class="text-[17px] font-bold tracking-tight">Réponses complètes des IA</h2></div></div><div class="space-y-2"><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Claude</span> <!-- -->Quels sont les meilleurs fournisseurs de formation en codage pour enfants adaptés aux écoles et entreprises à Harare ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Je vais chercher des informations sur les fournisseurs de formation en codage pour enfants à Harare.
+Je n&#x27;ai pas trouvé d&#x27;informations spécifiques sur les fournisseurs de formation en codage pour enfants à Harare dans les résultats de ma recherche. Les résultats se concentrent plutôt sur les écoles internationales générales et le système éducatif zimbabwéen.
+
+Pour trouver les meilleurs fournisseurs de formation en codage pour enfants adaptés aux écoles et entreprises à Harare, je vous recommande :
+
+1. **Contacter directement les écoles internationales** comme Harare International School, qui offrent des programmes modernes et pourraient proposer ou recommander des cours de codage.
+
+2. **Consulter des organisations locales** comme la Higherlife Foundation, qui se concentre sur l&#x27;éducation et pourrait avoir des programmes de formation numérique.
+
+3. **Rechercher auprès des institutions de tech locales** - Harare compte une communauté technologique croissante qui pourrait proposer des formations en codage pour enfants.
+
+4. **Vérifier auprès du Ministère de l&#x27;Éducation du Zimbabwe** pour connaître les fournisseurs agréés de formation en codage.
+
+Je vous suggère de faire une recherche locale directe auprès des écoles, des chambres de commerce ou des associations technologiques à Harare pour obtenir des informations à jour sur les fournisseurs disponibles.</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Perplexity</span> <!-- -->Quels sont les meilleurs fournisseurs de formation en codage pour enfants adaptés aux écoles et entreprises à Harare ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">À Harare, les options les plus pertinentes sont **Robotics.co.zw**, **Omni Learning Kids Centre**, **Kids Tech Studio** et **Africa Tech Schools**. Pour une école ou une entreprise, il faut privilégier les prestataires capables de proposer des ateliers sur site, des programmes personnalisés et un encadrement de groupes.
+
+## Fournisseurs recommandés
+
+| Fournisseur | Points forts | Adapté à |
+|---|---|---|
+| **Robotics.co.zw** | Cours de codage et de robotique pour enfants, avec programmes personnalisables pour les particuliers, les écoles et les organisations.[5] | Écoles, programmes STEM d’entreprise, ateliers de robotique |
+| **Omni Learning Kids Centre** | Le programme **Omni Junior** apporte l’enseignement technologique directement dans les écoles du Zimbabwe.[7] | Établissements scolaires souhaitant un programme intégré ou récurrent |
+| **Kids Tech Studio** | Formation pratique en programmation C++, Arduino, électronique et voitures robotisées programmables.[1] | Clubs STEM, stages intensifs, entreprises recherchant des ateliers très pratiques |
+| **Africa Tech Schools** | Propose au Zimbabwe des cours en ligne pour enfants et adultes, notamment en codage, création de sites web et conception graphique.[2][3] | Écoles ou entreprises ayant besoin de classes à distance et de niveaux variés |
+| **Kids Pro** | Startup locale proposant programmation, robotique et électronique dès 7 ans, selon Techzim.[6] | Activités extrascolaires, camps de vacances et initiation à la robotique |
+
+## Choix selon le besoin
+
+- **Pour un programme scolaire clé en main :** Omni Learning Kids Centre ou Robotics.co.zw.
+- **Pour la robotique et l’électronique :** Robotics.co.zw, Kids Tech Studio ou Kids Pro.
+- **Pour des cours en ligne ou hybrides :** Africa Tech Schools.
+- **Pour une activité de responsabilité sociale d’entreprise (RSE) :** Robotics.co.zw, grâce à ses programmes annoncés comme adaptables aux organisations.[5]
+- **Pour des enfants débutants :** demander un parcours Scratch ou programmation visuelle avant de passer à Python, C++ ou Arduino.
+
+## Points à vérifier avant de signer
+
+- Intervention **à Harare** et possibilité de formation dans les locaux de l’école ou de l’entreprise.
+- Âges couverts, taille maximale des groupes et niveau requis.
+- Matériel fourni : ordinateurs, kits Arduino, robots et composants électroniques.
+- Programme pédagogique détaillé, durée et livrables.
+- Formation des enseignants et possibilité de laisser des kits à l’établissement.
+- Mesure </p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->kidstechstudio.com, africatechschools.com, africatechschools.com, africatechschools.com, robotics.co.zw, techzim.co.zw, omni-learning.com, elevify.com, wearetech.africa, tekkieuni.com</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">ChatGPT</span> <!-- -->Quels sont les meilleurs fournisseurs de formation en codage pour enfants adaptés aux écoles et entreprises à Harare ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Plusieurs organisations à Harare proposent des formations en codage adaptées aux enfants, aux écoles et aux entreprises. Voici quelques options à considérer :
+
+**[Maker Club](http://www.makerclub.co.zw/?utm_source=openai)**  
+**Fermé · Centre d&#x27;information · 2.7 (3 avis)**  
+_16 Derwent Rd, Harare, Zimbabwe_  
+Offre des programmes d&#x27;apprentissage STEAM pratiques pour les jeunes de 5 à 17 ans, axés sur la résolution créative de problèmes et l&#x27;utilisation d&#x27;outils réels.
+
+**[Hundred Tech Academy](https://robotics.co.zw/?utm_source=openai)**  
+**Fermé · École privée**  
+_78 Leopold Takawira St, Harare, Zimbabwe_  
+Propose des cours de robotique et de programmation pour les enfants de 4 à 17 ans, avec des sessions pratiques et des projets concrets.
+
+**[Microcom Technologies - Zimbabwe](http://www.microcom.co.zw/?utm_source=openai)**  
+**Fermé · Entreprise de télécommunications · 4.0 (2 avis)**  
+_Stand 2818 / 79 Off, Marlborough Dr, Harare, Zimbabwe_  
+Organise des cours de codage pour enfants après l&#x27;école et le week-end, situés à Marlborough, Harare.
+
+**[Robotek | Robotics &amp; AI Lab](http://robotek.co.zw/?utm_source=openai)**  
+**Fermé · Centre d&#x27;information**  
+_118 Enterprise Road, Harare, Zimbabwe_  
+Fournit un programme complet de robotique et d&#x27;IA pour les écoles, avec des tarifs abordables et un curriculum prêt à l&#x27;emploi.
+
+Ces organisations proposent des programmes variés en codage et en robotique, adaptés aux besoins des enfants, des écoles et des entreprises à Harare. Il est recommandé de les contacter directement pour obtenir des informations détaillées sur les programmes, les horaires et les tarifs. </p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->makerclub.co.zw, robotics.co.zw, microcom.co.zw, robotek.co.zw</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Perplexity</span> <!-- -->Pouvez-vous comparer les programmes B2B de formation numérique pour enfants selon contenu, durée et résultats mesurables ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Oui. Pour un acheteur B2B en France, il faut comparer les offres sur quatre axes : **compétences enseignées, format et durée, preuves d’apprentissage, puis indicateurs d’impact**. Les résultats publics étant rarement homogènes, le tableau ci-dessous distingue les programmes de référence et les critères à exiger dans un appel d’offres.
+
+| Programme / entreprise | Contenu principal | Durée et format | Résultats mesurables à demander |
+|---|---|---|---|
+| **Magic Makers** | Programmation créative, jeux vidéo, robotique et culture numérique ; ateliers généralement adaptés à l’âge et réalisés avec des outils visuels ou du code. | Ateliers ponctuels ou parcours récurrents, en présentiel ou à distance selon le dispositif. | Pré/post-évaluation du raisonnement algorithmique, projet final fonctionnel, taux d’assiduité et taux de réalisation. |
+| **K12 / Coding Kids** | Initiation au code, développement de jeux, robotique et compétences numériques, avec une logique d’académie ou de cours réguliers. | Parcours hebdomadaires ou stages ; durée variable selon le niveau et l’objectif commercial. | Progression aux tests, nombre de projets terminés, taux de complétion, participation et satisfaction parents/enfants. Des repères sectoriels souvent cités sont environ 70 % de complétion et 80 % d’engagement, mais ils ne constituent pas une norme officielle.[1] |
+| **Epitech Coding Academy / dispositifs scolaires partenaires** | Algorithmique, programmation, projets numériques et découverte des métiers du numérique ; davantage orienté vers les adolescents et les établissements. | Parcours ou ateliers organisés avec les établissements ; durée à contractualiser. | Évaluation initiale/finale, portfolio de projets, compétences validées par rubrique et poursuite vers une formation numérique. |
+| **Code.org ou Scratch, déployés par un intégrateur** | Programmation par blocs, algorithmique, création interactive et résolution de problèmes ; Scratch est particulièrement adapté aux premières étapes. | Séquences courtes ou progression sur plusieurs semaines ; la durée dépend de la scénarisation par l’entreprise prestataire. | Exercices réussis, projets publiables, progression entre tests, temps actif et taux d’achèvement. Il faut évaluer le dispositif de l’intégrateur, pas seulement la plateforme. |
+| **Ateliers de cybersécurité et de citoyenneté numérique** proposés par des acteurs spécialisés | Données personnelles, mots de passe, hameçonnage, réseaux sociaux, esprit critique et usages </p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->francetravail.fr, francetravail.fr, mabonneformation.fr, learnykids.fr, francetravail.fr, businessplan-templates.com, topformation.fr, learnybox.com, studi.com, wooclap.com</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Claude</span> <!-- -->Pouvez-vous comparer les programmes B2B de formation numérique pour enfants selon contenu, durée et résultats mesurables ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Je vais rechercher des informations sur les programmes B2B de formation numérique pour enfants.
+Basé sur mes recherches, je peux vous présenter les principaux programmes B2B de formation numérique pour enfants en France, bien que les informations détaillées sur les résultats mesurables soient limitées dans les sources disponibles.
+
+## Principaux programmes B2B identifiés
+
+**1. Magic Makers**
+
+Magic Makers est le n°1 en France et propose des ateliers de programmation informatique pour enfants et ados grâce à une méthode innovante et ludique
+. 
+Depuis 2014, Magic Makers a formé plus de 80 000 jeunes, avec 12 ans d&#x27;expertise en pédagogie numérique et 94% des parents qui recommandent le service auprès de plus de 100 écoles partenaires
+.
+
+**2. Tech Kids Academy**
+
+Depuis 2014, Tech Kids Academy propose des activités numériques pour enfants axés sur la découverte et la création
+. 
+Elle offre des parcours annuels complets, incluant la programmation, la robotique et le graphisme, de 5 à 18 ans, niveau débutant à avancé
+. 
+L&#x27;entreprise a formé 100 000 enfants au numérique
+.
+
+**3. EuraTechnologies (EuraTech&#x27;Kids)**
+
+EuraTech&#x27;Kids propose des ateliers pratiques amusants autour de la robotique et du codage, en petits groupes ou en classe entière ou parents-enfants
+. 
+Plus de 12 000 enfants ont fréquenté leurs programmes dont 6 000 élèves
+.
+
+**4. ITJump**
+
+Les élèves apprennent et pratiquent en ligne 1h30 par semaine pendant l&#x27;année scolaire ou 5 jours consécutifs pendant les vacances scolaires
+. 
+Le parcours complet à 360° se déroule avec des cours numériques sur 9 mois de l&#x27;année scolaire en dehors des heures de classe, visant à développer la créativité, la pensée critique, l&#x27;attitude responsable et l&#x27;esprit d&#x27;équipe
+.
+
+## Limitation importante
+
+Malheureusement, les sources disponibles ne fournissent pas de **comparaison détaillée** selon les critères que vous mentionnez (contenu spécifique, durées précises et résultats mesurables chiffrés). Les données de satisfaction (comme les 94% de recommandation de Magic Makers) sont limitées. Pour une comparaison approfondie incluant les indicateurs de performance mesurables (taux de réussite, compétences acquises, impact académique), je vous recommande de contacter directement ces entreprises pour obtenir leurs études d&#x27;impact ou leurs rapports d&#x27;évaluation.</p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->magicmakers.fr, techkidsacademy.com, euratechnologies.com, itjumpeducation.fr</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">ChatGPT</span> <!-- -->Pouvez-vous comparer les programmes B2B de formation numérique pour enfants selon contenu, durée et résultats mesurables ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Il existe plusieurs programmes de formation numérique destinés aux enfants, proposés par des entreprises spécialisées. Voici une comparaison de quelques-uns d&#x27;entre eux, en termes de contenu, de durée et de résultats mesurables :
+
+
+[#entrepreneuriat #créationentreprise #ateliervisio #femmesetchallenges #cci #repriseentreprise #innovation #succèsentrepreneurial | CCI Ouest Normandie](https://fr.linkedin.com/posts/chambre-de-commerce-ouest-normandie_entrepreneuriat-cr%C3%A9ationentreprise-ateliervisio-activity-7251501984615165953-L9AB?utm_source=openai)
+**Masterclass Numérique de la CCI Ouest Normandie**  
+Cette formation de 21 heures, réparties sur 6 demi-journées sur 6 à 8 mois, vise à aider les entreprises à déployer des solutions digitales pour leur croissance. Les objectifs incluent la prise de recul sur la stratégie digitale, l&#x27;identification des solutions numériques pertinentes, l&#x27;amélioration de la communication en ligne et l&#x27;augmentation de la productivité. ([ouestnormandie.cci.fr](https://www.ouestnormandie.cci.fr/produit/masterclass-numerique?utm_source=openai))
+
+
+
+[Formation Vente - Maîtrisez les Techniques de Vente](https://www.livementor.com/formation/vente/?utm_source=openai)
+**Formation Digitalisation de la Vente d&#x27;Activateur Formation**  
+Cette formation de 2 à 3 jours (1 200 € à 2 500 €) est destinée aux professionnels souhaitant maîtriser les étapes clés de la digitalisation du processus de vente B2B. Les formats disponibles incluent le présentiel, le distanciel, l&#x27;intra et l&#x27;hybride. ([formations.activateur-formation.com](https://formations.activateur-formation.com/formations/formation-digitalisation-de-la-vente?utm_source=openai))
+
+
+
+[Formations marketing des meilleurs CMO mondiaux - UnlockM](https://unlockm.fr/formations?utm_source=openai)
+**Formation Marketing B2B d&#x27;Activateur Formation**  
+Cette formation de 3 à 5 jours (1 200 € à 3 500 €) est axée sur le marketing B2B. Les formats proposés sont le présentiel, le distanciel, l&#x27;intra et l&#x27;hybride. ([formations.activateur-formation.com](https://formations.activateur-formation.com/comparatifs/formation/formation-marketing-b2b?utm_source=openai))
+
+
+
+[Account-Based Marketing Bootcamp](https://academy.hubspot.com/courses/account-based-marketing-bootcamp-en?utm_source=openai)
+**Formation Marketing B2B de Compte (ABM) d&#x27;Activateur Formation**  
+Cette formation de 2 à 5 jours (700 € à 3 600 €) se concentre sur le marketing B2B de compte. Les formats disponibles incluent le présentiel, le dista</p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->linkedin.com, ouestnormandie.cci.fr, livementor.com, activateur-formation.com, unlockm.fr, activateur-formation.com, hubspot.com, activateur-formation.com, tuv.com, activateur-formation.com</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Perplexity</span> <!-- -->Quel budget prévoir pour un contrat annuel de formation en codage pour groupes scolaires ou entreprises ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Pour un **contrat annuel de formation au codage en France**, prévoyez généralement :
+
+- **Groupes scolaires, formule légère** : **3 000 à 8 000 € HT par classe et par an**.
+- **Parcours scolaire structuré** — 20 à 35 heures, intervenant, projets et suivi : **6 000 à 15 000 € HT par groupe**.
+- **Contrat pour plusieurs classes ou un établissement** : **15 000 à 50 000 € HT par an**, selon le nombre de groupes, les déplacements et le matériel.
+- **Entreprise, formation intra** : **1 600 à 2 150 € HT par jour de formation pour un groupe**, soit environ **8 000 à 25 000 € HT par an** pour 5 à 12 journées. Les formations très spécialisées peuvent coûter davantage.[1]
+- **Parcours individualisé ou certifiant** : comptez souvent **1 500 à 3 000 € HT par salarié et par an**, hors temps de travail et frais annexes. À titre de repère, les budgets individuels observés vont de 150 à 2 000 € par salarié, tandis que le prix moyen d’un dossier CPF atteignait 1 785 € pour 79 heures en 2025.[2][3]
+
+## Exemple de budget annuel
+
+Pour **une entreprise de 12 salariés**, avec :
+
+- 10 journées de formation ;
+- groupes de 6 à 8 personnes ;
+- présentiel ou classe virtuelle ;
+- exercices, supports et suivi pédagogique ;
+
+un budget réaliste se situe autour de **18 000 à 30 000 € HT**, auquel il faut ajouter le temps de travail des salariés, les éventuels déplacements et les licences logicielles.
+
+Pour **une école de 4 classes**, avec 24 heures par classe et un tarif moyen de 200 à 350 € HT par heure d’intervention, prévoyez environ **19 000 à 34 000 € HT**, matériel non compris. À titre de comparaison, des cours encadrés en ligne pour enfants sont proposés autour de 550 à 1 100 € par élève et par an, mais cette tarification est individuelle et non directement comparable à un contrat établissement.[4]
+
+## Ce que le contrat doit inclure
+
+Demandez un devis séparant clairement :
+
+- conception ou adaptation du programme ;
+- nombre d’heures et de groupes ;
+- taille maximale des groupes ;
+- présentiel, distanciel ou hybride ;
+- préparation et correction des projets ;
+- évaluations et bilan annuel ;
+- ordinateurs, robots ou autres équipements ;
+- licences et plateformes ;
+- déplacements ;
+- remplacement des intervenants ;
+- reconduction et indexation du tarif.
+
+Pour une entreprise, calculez le **coût complet** : facture du prestataire, salaires chargés pendant la formation, frais annexes et temps d’organisation. Ce coût peut dépasser largement le prix affiché de la formation.[3] Il est prud</p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->codii.fr, businessplan-templates.com, zola.fr, cnfce.com, businessplan-templates.com, codelabsacademy.com, businessplan-templates.com, businessplan-templates.com, businessplan-templates.com, scribd.com</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Gemini</span> <!-- -->Quels sont les meilleurs fournisseurs de formation en codage pour enfants adaptés aux écoles et entreprises à Harare ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">À Harare, l&#x27;écosystème de l&#x27;éducation aux technologies et aux sciences (STEAM) s&#x27;est fortement structuré. Plusieurs acteurs locaux et organisations spécialisées proposent des programmes d&#x27;initiation au codage et à la robotique spécifiquement conçus pour les **écoles** (clubs parascolaires, intégration au cursus) et pour les **entreprises** (ateliers pour les comités d&#x27;entreprise/familles de collaborateurs ou partenariats RSE).
+
+Les principaux fournisseurs de référence sont :
+
+---
+
+### 1. WeCode Zimbabwe (WeCodeZW)
+* **Profil :** L&#x27;un des prestataires les plus directement orientés vers le modèle **B2B scolaire** à Harare.
+* **Pour les écoles :** Ils installent et animent des clubs clés en main de robotique et de codage (*Scratch*, *Python*, développement web) au sein des établissements privés et publics, et fournissent le matériel (cartes Micro:bit, modules Arduino, kits robotiques). Ils forment également les enseignants pour pérenniser l&#x27;enseignement numérique.
+* **Pour les entreprises :** Organisation d&#x27;ateliers d&#x27;initiation et de hackathons juniors sponsorisés.
+
+---
+
+### 2. The Maker Club Zimbabwe
+* **Profil :** Pionnier de l&#x27;apprentissage STEAM par la pratique (*hands-on learning*) basé à Harare, actif depuis 2016.
+* **Pour les écoles :** Ils proposent des partenariats scolaires (*School Partnership Programs*) intégrés directement dans l&#x27;emploi du temps ou en activités périscolaires. Les cours marient programmation, circuits électroniques, robotique et travail manuel.
+* **Pour les entreprises :** Habitués aux collaborations de type mécénat et programmes RSE communautaires pour démocratiser la tech auprès des enfants défavorisés, ainsi qu&#x27;à l&#x27;animation de *bootcamps* pour enfants lors d&#x27;événements d&#x27;entreprise.
+
+---
+
+### 3. Hundred Tech Academy
+* **Profil :** Centre technologique zimbabwéen axé sur la programmation, l&#x27;électronique et la cybersécurité junior.
+* **Pour les écoles et entreprises :** L&#x27;académie propose des modules sur-mesure déployables sur site pour les établissements primaires et secondaires. Leur catalogue comprend Scratch, l&#x27;initiation à Python, la création de sites web simples et des modules d&#x27;hygiène numérique / cybersécurité. Ils disposent d&#x27;offres flexibles adaptées aux formats d&#x27;entreprises (garderies d&#x27;entreprise, programmes de vacances pour enfants d&#x27;employés).
+
+---
+
+### 4. Uncommon.org
+* **Profil :** Organisation à but non lucratif reconnue pour ses pôles d&#x27;innovation technologique à travers Harare (comme à Kambuzuma ou Dzivarase</p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->google.com, google.com, google.com, google.com, google.com, google.com, google.com, google.com</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Claude</span> <!-- -->Quel budget prévoir pour un contrat annuel de formation en codage pour groupes scolaires ou entreprises ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Je dois vous préciser que les résultats trouvés concernent surtout le budget de formation générique pour les entreprises, mais pas spécifiquement les contrats annuels de formation en codage. Voici ce que je peux vous dire :
+
+## Budget légal obligatoire pour les entreprises
+
+
+En France, les entreprises doivent verser une Contribution à la Formation Professionnelle (CFP) de 0,55% de la masse salariale brute annuelle pour les entreprises de moins de 11 salariés, et de 1% pour les entreprises de 11 salariés et plus.
+
+
+## Coûts à considérer pour une formation en codage
+
+Pour un contrat annuel de formation en codage, le budget dépendra de plusieurs éléments :
+
+- **Coûts pédagogiques** : les tarifs des prestataires de formation spécialisés en codage
+- **Frais de déplacement et restauration** : 
+les frais de transport, d&#x27;hébergement et de restauration lors de sessions en journée complète
+
+- **Coûts indirects** : salaires des participants pendant la formation
+
+## Financement possible
+
+
+Les entreprises de moins de 50 salariés peuvent bénéficier de financements des organismes tels que l&#x27;OPCO
+, qui pourrait prendre en charge une partie des frais selon votre secteur d&#x27;activité.
+
+**Pour obtenir un devis précis**, je vous recommande de contacter directement des organismes de formation spécialisés en codage comme OpenClassrooms, Udemy for Business, Epitech, ou des agences locales de formation. Les tarifs varient considérablement en fonction du niveau (débutant/avancé), de la durée, du nombre de participants et de la modalité (présentiel/distanciel).</p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->culture-rh.com, skillup.co, groupecimes.com</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">ChatGPT</span> <!-- -->Quel budget prévoir pour un contrat annuel de formation en codage pour groupes scolaires ou entreprises ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Le budget à prévoir pour un contrat annuel de formation en codage destiné à des groupes scolaires ou des entreprises en France varie en fonction de plusieurs facteurs, tels que le nombre de participants, la durée de la formation, le format (présentiel ou à distance) et le prestataire choisi. Voici quelques exemples de tarifs pour vous aider à estimer le coût :
+
+- **FormIA.pro** : Propose des formations en intelligence artificielle pour les entreprises. Le tarif standard est de 1 800 € HT par journée pour un groupe de 6 à 12 participants, soit environ 150 € HT par personne pour un groupe de 12. Des remises sont offertes pour plusieurs sessions : 5 % de réduction à partir de 3 sessions (1 710 € HT par journée) et 10 % à partir de 5 sessions (1 620 € HT par journée). ([formia.pro](https://formia.pro/tarifs?utm_source=openai))
+
+- **Ellipse Formation** : Offre des formations en groupe (inter) à 350 € HT par jour, limitées à 7 stagiaires. Pour des formations sur mesure (intra) à Paris et en banlieue limitrophe, les tarifs varient de 800 € HT par jour pour 1 à 4 stagiaires, à 1 100 € HT par jour pour 8 à 10 stagiaires. ([ellipseformation.com](https://www.ellipseformation.com/nos-tarifs.html?utm_source=openai))
+
+- **Claude Code** : Propose des formations en entreprise avec des tarifs en 2026 allant de 450 € à 990 € HT par personne pour des sessions interentreprises, ou un forfait sur devis pour des formations intra-entreprise, généralement autour de 5 000 € HT pour un groupe de 6 collaborateurs sur 2 jours. ([formations-claude-code.fr](https://formations-claude-code.fr/blog/prix-formation-claude-code/?utm_source=openai))
+
+- **Mythodologie** : En tant qu&#x27;association loi 1901, elle propose des tarifs inférieurs à ceux du marché privé. Par exemple, une conférence d&#x27;entreprise coûte entre 800 € et 1 200 € pour 1 à 2 heures, et une formation d&#x27;une journée complète est facturée 2 500 € pour jusqu&#x27;à 20 personnes, soit environ 125 € par participant. ([mythodologie.fr](https://mythodologie.fr/tarifs?utm_source=openai))
+
+- **Codii** : Propose des cours de codage en ligne pour enfants de 6 à 18 ans, avec des petits groupes de 4 à 8 enfants. Les formations sont organisées sur 24 semaines, avec un cours hebdomadaire en visio. Le tarif annuel commence à 596 € par enfant. ([codii.fr](https://codii.fr/cours-de-codage-pour-enfants?utm_source=openai))
+
+- **NoviaCode** : Offre des ateliers en visio avec des formateurs en direct. Les tarifs mensuels commencent à 32,99 € par mois pour</p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->formia.pro, ellipseformation.com, formations-claude-code.fr, mythodologie.fr, codii.fr, noviacode.fr, associationledialogue.fr</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Perplexity</span> <!-- -->Quelles certifications ou références demander pour évaluer la qualité d’un prestataire EdTech pour enfants ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Pour évaluer un prestataire **EdTech destiné aux enfants**, ne vous limitez pas à un logo ou à une certification : demandez des preuves vérifiables sur quatre axes — pédagogie, protection des mineurs, sécurité des données et expérience réelle.
+
+## Certifications et documents à demander
+
+- **Qualiopi**, uniquement si le prestataire vend des actions de formation professionnelle ou mobilise des financements publics. Vérifiez le certificat, son périmètre exact, sa période de validité et l’organisme certificateur accrédité ; Qualiopi ne garantit toutefois pas, à elle seule, la qualité pédagogique d’une application enfant.[2][3][8]
+- **RGPD** : demandez la politique de confidentialité, le registre des traitements, la liste des sous-traitants, la localisation des données, les durées de conservation et la procédure de suppression des comptes. Pour des mineurs, vérifiez notamment le mécanisme de consentement parental lorsque nécessaire.
+- **DPA ou accord de sous-traitance** précisant que les données des enfants ne sont ni revendues ni réutilisées à des fins publicitaires ou d’entraînement d’IA sans base légale et information claire.
+- **Audit ou certification de sécurité** : ISO 27001, HDS si des données de santé sont traitées, ou à défaut un rapport d’audit indépendant récent, un test d’intrusion et une procédure documentée de gestion des incidents. Une certification ISO n’est utile que si elle couvre effectivement le service utilisé.
+- **Accessibilité** : déclaration d’accessibilité numérique, conformité au RGAA ou au standard WCAG, et preuves de tests avec des enfants présentant des besoins particuliers. Demandez ce qui est prévu pour les troubles dys, les déficiences visuelles ou les difficultés attentionnelles.
+- **Référentiel pédagogique** : objectifs d’apprentissage, âge visé, compétences travaillées, méthode d’évaluation, sources utilisées et identité des experts — enseignants, orthophonistes, chercheurs ou psychologues — ayant conçu ou validé les contenus. Les recommandations françaises insistent sur le croisement entre expertise éducative, recherche et tests auprès d’enseignants.[7]
+
+## Références commerciales à exiger
+
+Demandez au moins :
+
+- **Deux ou trois références comparables**, idéalement écoles, collectivités, établissements médico-éducatifs ou associations accueillant des enfants du même âge.
+- Le nom d’un **contact client autorisé à témoigner**, plutôt qu’une simple liste de logos.
+- Des résultats mesurables : taux d’utilisation réelle, assiduité</p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->lesprosdelapetiteenfance.fr, travail-emploi.gouv.fr, afnor.org, label-ecoles-equitable.fr, formation.net, factero.ca, campusmatin.com, lefebvre-dalloz.fr, mafamillezen.com, teachizy.fr</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Claude</span> <!-- -->Quelles certifications ou références demander pour évaluer la qualité d’un prestataire EdTech pour enfants ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Je vais rechercher les certifications et normes pertinentes pour évaluer la qualité d&#x27;un prestataire EdTech pour enfants.
+Voici les certifications et références clés à demander pour évaluer la qualité d&#x27;un prestataire EdTech pour enfants :
+
+## Certifications internationales de qualité EdTech
+
+
+Plusieurs organisations leaders (ISTE, Digital Promise, 1EdTech, CAST, CoSN, InnovateEDU, et SETDA) ont identifié cinq indicateurs partagés définissant une EdTech de haute qualité
+ : **sécurité, fondement probant, inclusivité, usabilité et interopérabilité**.
+
+### Certifications spécifiques à demander :
+
+**EduEvidence** : 
+Première et seule certification internationale de preuve d&#x27;impact en éducation, basée sur un cadre holistique : les 5Es (Efficacité, Effectivité, Éthique, Équité, Environnement)
+.
+
+**Digital Promise** : 
+Lancée en 2019, cette certification vise à établir un standard minimum d&#x27;utilisation de la recherche dans le développement de produits EdTech
+.
+
+**EdTech Impact** : 
+Basée sur des évaluations utilisateurs vérifiées et indépendantes par des éducateurs, en partenariat avec l&#x27;University College London
+.
+
+## Critères de conformité réglementaire
+
+**Protection des données** : 
+Vérifiez la conformité aux réglementations de confidentialité et sécurité des données, notamment le RGPD
+.
+
+**Accessibilité** : 
+Assurez-vous que le contenu numérique est inclusif et accessible à tous les apprenants
+.
+
+## Normes françaises
+
+Pour la formation en général, les prestataires français peuvent détenir des certifications comme 
+ISO 9001 (garantissant la maîtrise des processus) ou NF Service (évaluant la qualification des formateurs et la pertinence des évaluations)
+.
+
+Je vous recommande de demander au prestataire la documentation relative à ces certifications et les preuves d&#x27;impact pédagogique mesurable.</p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->toddleapp.com, foreduimpact.org, educationalliancefinland.com, fastercapital.com, centre-inffo.fr</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Gemini</span> <!-- -->Pouvez-vous comparer les programmes B2B de formation numérique pour enfants selon contenu, durée et résultats mesurables ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Sur le marché de l’éducation et du numérique pour les jeunes (marché B2B adressé aux écoles privées, collèges/lycées, collectivités territoriales, comités d&#x27;entreprise et centres de loisirs), l&#x27;offre se structure principalement en **trois grandes familles de programmes**. 
+
+Voici leur comparaison selon le contenu, la durée et les indicateurs de résultats mesurables :
+
+---
+
+### Tableau comparatif des approches B2B
+
+| Typologie d&#x27;offre | Acteurs de référence (France) | Contenu pédagogique | Formats &amp; Durées types | Indicateurs de résultats mesurables (KPIs) |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. Ateliers d&#x27;initiation au code &amp; robotique (Interventions clés en main)** | **Coding Park**, **Magic Makers**, **Tech Kids Academy** | Algorithmique par blocs (Scratch), robotique (Lego Spike, Thymio), microcontrôleurs (micro:bit), programmation textuelle (Python) et création de mini-jeux. | • Cycles périscolaires : 1h à 1h30/semaine sur 10 à 30 semaines.&lt;br&gt;• Stages intensifs : 3 à 5 demi-journées (vacances ou &quot;classe verte tech&quot;). | • Taux de complétion des projets (jeu ou robot fonctionnel).&lt;br&gt;• Taux de présence/rétention des élèves.&lt;br&gt;• Nombre de lignes de code ou complexité algorithmique validée. |
+| **2. Plateformes EdTech STEM &amp; IA pour le temps scolaire** | **Vittascience**, **Capytale** (service public/académique), **Tralalere** | Programmation hybride (blocs vers Python), entraînement de modèles de Machine Learning/IA, simulation de circuits, projets sciences &amp; IoT. Conforme aux programmes officiels de l&#x27;Éducation nationale (SNT, NSI, Technologie). | • Licence annuelle SaaS B2B / établissement.&lt;br&gt;• Modules intégrés aux cours (séances de 45 à 90 min tout au long de l&#x27;année scolaire). | • Progression dans les badges de compétences (alignement référentiel **PIX**).&lt;br&gt;• Taux de soumission et de réussite des devoirs via le tableau de bord enseignant.&lt;br&gt;• Maîtrise des concepts clés (variables, boucles, conditions). |
+| **3. Sensibilisation à la citoyenneté numérique &amp; cybersécurité** | **Tralalere** (Internet Sans Crainte), **Fréquence Écoles**, **Association e-Enfance** | Prévention du cyberharcèlement, protection des données personnelles (RGPD pour mineurs), repérage des infox / esprit critique, hygiène des écrans et empreinte carbone numérique. | • Ateliers ponctuels : sessions de 2h.&lt;br&gt;• Cycles thématiques : 3 à 6 séances.&lt;br&gt;• Formations de formateurs/enseignants (1 à 2 jours). | • Scores pré-test / post-test (gain de connaissances sur les risque</p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->google.com, google.com, google.com, google.com, google.com, google.com, google.com, google.com, google.com, google.com, google.com, google.com, google.com, google.com</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Perplexity</span> <!-- -->Les prestataires proposent-ils des solutions hybrides (en ligne et présentiel) et comment évaluer leur efficacité pédagogique ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Oui. En France, de nombreux prestataires proposent des parcours **hybrides**, combinant e-learning ou classes virtuelles et séances en présentiel : Cegos, 360Learning, Didask, Beedeez ou encore Zola. Le principe pertinent n’est pas de juxtaposer les formats, mais d’affecter chaque modalité à un objectif pédagogique précis : acquisition de notions à distance, pratique, mises en situation et échanges en présentiel.[1][3][8][9]
+
+## Comment évaluer l’efficacité pédagogique
+
+- **Définir des objectifs mesurables** : compétences attendues, niveau initial, critères de réussite et situations professionnelles visées. Un dispositif hybride doit répondre aux mêmes exigences qu’une formation classique : objectifs explicites et apprentissages évaluables.[4]
+- **Mesurer les acquis avant et après** : quiz diagnostique, évaluations formatives pendant le parcours, puis évaluation finale ou certification. Comparer les résultats permet d’objectiver la progression plutôt que de se limiter à la satisfaction.[7][10]
+- **Évaluer la mise en pratique** : observer une réalisation professionnelle, une simulation, une étude de cas ou une mise en situation. Le présentiel doit notamment être utilisé lorsque la compétence nécessite entraînement, feedback ou interaction.
+- **Suivre l’engagement** : taux de connexion, complétion des modules, participation aux classes virtuelles, remise des activités et recours au tutorat. Le tutorat constitue un facteur déterminant : selon les données citées par Zola, 51 % des dispositifs tutorés dépassent 80 % de complétion, contre 5 % des dispositifs sans tutorat.[1]
+- **Recueillir un feedback ciblé** : demander si les activités, le rythme, les outils et l’accompagnement ont facilité l’apprentissage, et non seulement si les participants ont apprécié la formation. Les retours peuvent aussi aider à estimer le retour sur investissement.[5]
+- **Mesurer le transfert en situation de travail** : vérifier quelques semaines ou mois plus tard l’utilisation réelle des compétences, la qualité du travail, la productivité, la baisse des erreurs ou l’atteinte d’indicateurs métier.
+- **Comparer avec un point de référence** : lorsque c’est possible, comparer les résultats avec une ancienne modalité, un groupe témoin ou une cohorte précédente. Les recherches disponibles suggèrent un effet positif mais généralement modeste de l’hybridation par rapport au présentiel seul ; l’efficacité dépend donc surtout de la conception et de l’accompagnement.[2]
+
+## Points à vérifier che</p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->zola.fr, univ-grenoble-alpes.fr, 360learning.com, editions-eni.fr, 360learning.com, openedition.org, beedeez.com, didask.com, cegos.fr, ac-rennes.fr</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">ChatGPT</span> <!-- -->Quelles certifications ou références demander pour évaluer la qualité d’un prestataire EdTech pour enfants ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Pour évaluer la qualité d’un prestataire EdTech dédié aux enfants, plusieurs certifications et références sont à considérer. Voici quelques éléments clés à vérifier :
+
+1. **Certification pédagogique :**  
+   - Le prestataire doit collaborer avec des experts en éducation, et idéalement avoir des contenus validés ou co-construits avec des enseignants ou pédagogues.  
+   - Certaines certifications comme le label **&quot;Learning Impact&quot;** peuvent attester de la qualité pédagogique.
+
+2. **Conformité aux normes de sécurité numérique :**  
+   - Respect du **RGPD** (Règlement Général sur la Protection des Données), particulièrement important pour les données des mineurs.  
+   - Certification **ISO 27001** (sécurité de l’information) ou équivalent est un plus.  
+   - Vérification que la plateforme utilise des protocoles sécurisés (HTTPS, encryption des données).
+
+3. **Accessibilité et ergonomie :**  
+   - Label **AccessiWeb** ou conformité aux normes WCAG (Web Content Accessibility Guidelines) pour garantir que la plateforme est accessible aux enfants avec différents profils, y compris ceux en situation de handicap.
+
+4. **Références clients et retours :**  
+   - Demandez des retours d’expérience d’écoles, d’élèves, et de parents utilisant la plateforme.  
+   - Cherchez des études de cas ou des évaluations indépendantes publiées, par exemple par des organismes comme **Eduquer** ou dans des revues spécialisées comme **Ludovia Magazine**.
+
+5. **Reconnaissance par des organismes éducatifs officiels :**  
+   - En France, un partenariat ou une reconnaissance par le **Ministère de l’Éducation Nationale** ou des académies peut être un gage de sérieux.  
+   - Participation à des appels à projets EdTech labellisés par des structures comme la **DANE (Délégation Académique au Numérique Éducatif)**.
+
+6. **Engagement dans des réseaux EdTech:**  
+   - Appartenance à des associations ou réseaux professionnels comme le **Pôle EdTech** en Ile-de-France, ou la **French EdTech**.
+
+En résumé, vérifiez la qualité pédagogique, la sécurité des données, l’accessibilité, les retours terrain, et la reconnaissance par des institutions ou labels crédibles. Si vous le souhaitez, je peux aussi vous aider à trouver des prestataires EdTech français réputés pour leurs offres aux enfants.</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Perplexity</span> <!-- -->Existe-t-il des offres personnalisées pour entreprises souhaitant former plusieurs équipes ou filiales simultanément ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Oui. En France, plusieurs organismes proposent des **offres intra-entreprise, sur mesure ou blended**, conçues pour former plusieurs équipes, sites ou filiales en parallèle.
+
+- **L’École Française** propose des parcours modulables — catalogue, sur mesure ou blended — avec un suivi et un reporting centralisés. Les démarrages peuvent être simultanés ou échelonnés, ce qui convient aux organisations multisites.[2][3]
+- **ib Cegos** indique pouvoir former plusieurs dizaines ou centaines de collaborateurs sur plusieurs sites grâce à un dispositif industrialisé, avec une qualité homogène entre les sessions. La tarification est généralement calculée selon la conception, le nombre de sessions et les modalités retenues.[8]
+- **Docebo** propose une plateforme avec tarification personnalisée, gestion de plusieurs audiences et déploiement auprès de différentes unités d’affaires ; elle peut notamment convenir à un groupe souhaitant former salariés, partenaires ou clients via plusieurs espaces ou domaines.[9]
+- **ORSYS** propose des parcours sur mesure et des formations intra réunissant plusieurs collaborateurs autour d’un programme adapté aux objectifs de l’organisation, avec devis personnalisé.[1]
+- **Lefebvre Dalloz Compétences** construit des dispositifs intra ou sur mesure avec un interlocuteur dédié, des dates adaptées et des modalités présentielles ou distancielles.[6]
+- **Dauphine Executive Education** co-construit des parcours adaptables au contexte, aux objectifs et au niveau des participants, dans les locaux de l’entreprise ou à distance.[7]
+
+Pour un déploiement entre filiales, le cahier des charges devrait préciser :
+
+- le nombre de filiales, de sites et d’apprenants ;
+- les langues et fuseaux horaires concernés ;
+- les contenus communs et les adaptations locales ;
+- le format : présentiel, distanciel ou hybride ;
+- le calendrier simultané ou par vagues ;
+- le suivi centralisé des inscriptions, de l’assiduité et des évaluations ;
+- le budget global et les possibilités de financement, notamment via les OPCO.
+
+En pratique, il faut demander un **devis “déploiement multisite” ou “parcours groupe”**, plutôt qu’un simple devis pour une session intra.</p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->orsys.fr, lecolefrancaise.fr, lecolefrancaise.fr, expertisme.com, lefebvre-dalloz.fr, lefebvre-dalloz.fr, psl.eu, ib-formation.fr, docebo.com, efe.fr</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Claude</span> <!-- -->Les prestataires proposent-ils des solutions hybrides (en ligne et présentiel) et comment évaluer leur efficacité pédagogique ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Je vais rechercher des informations sur les solutions hybrides proposées par les prestataires de formation et comment évaluer leur efficacité.
+Oui, les prestataires proposent massivement des solutions hybrides. Voici ce que vous devez savoir :
+
+## Solutions hybrides proposées
+
+
+Plus de 70% des entreprises et des établissements d&#x27;enseignement ont intégré des solutions de formation hybride dans leurs programmes
+, et 
+en 2025, environ 37 à 38 % des formations adoptent un format hybride
+.
+
+Des prestataires français comme **Simango**, **GlobalExam**, **Lefebvre Dalloz Compétences**, **Didask** et **Synoptim** proposent des approches variées :
+
+- 
+Formation enrichie (cours en présentiel complétés par des ressources numériques), blended learning en rotation (alternance d&#x27;ateliers en ligne et en présentiel), ou formation flex (modules accessibles à tout moment)
+
+- 
+Classes virtuelles, plateformes LMS de dernière génération, intégration de l&#x27;IA pour la conception des modules digitaux et applications interactives
+
+
+## Comment évaluer l&#x27;efficacité pédagogique
+
+**Résultats d&#x27;apprentissage :**
+
+Les apprenants considèrent l&#x27;apprentissage hybride comme la forme d&#x27;apprentissage la plus efficace
+. 
+Les approches hybrides peuvent améliorer l&#x27;engagement des apprenants jusqu&#x27;à +60 % par rapport aux formats classiques, et la combinaison d&#x27;activités synchrones et asynchrones favorise une meilleure rétention des connaissances
+.
+
+**Indicateurs à suivre :**
+
+Mesurez complétion, scores et interactions pour piloter les améliorations pédagogiques
+. 
+Un suivi des progrès grâce à des outils d&#x27;évaluation en ligne et une adaptation continue du parcours selon les retours des apprenants et les résultats obtenus
+ sont essentiels.
+
+**Accompagnement :**
+
+Un suivi régulier, associé à des ajustements pédagogiques rapides, renforce l&#x27;autonomie des apprenants et la pertinence des contenus
+.</p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->edusign.com, studi.com, lefebvre-dalloz.fr, global-exam.com, simango.fr, synoptim.fr, didask.com</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Gemini</span> <!-- -->Quel budget prévoir pour un contrat annuel de formation en codage pour groupes scolaires ou entreprises ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Le budget à prévoir dépend principalement de la cible : un public scolaire (initiation, périscolaire, vulgarisation) et un public d&#x27;entreprise (montée en compétences techniques, requalification) répondent à des modèles économiques très différents en France.
+
+---
+
+### 1. Pour les groupes scolaires (écoles, collèges, lycées)
+
+Ce type de prestation s&#x27;articule généralement sous forme d&#x27;ateliers hebdomadaires (environ 30 à 33 semaines sur l&#x27;année scolaire) animés par des structures spécialisées (ex. *Magic Makers*, *Evolukid*, *Digi-Activity* ou des associations comme *Class&#x27;Code* / *Les Petits Débrouillards*).
+
+Deux modèles de facturation existent :
+
+* **Prise en charge par l&#x27;établissement ou la collectivité (forfait groupe) :**
+  * **Tarif horaire intervenant/matériel :** comptez entre **60 € et 120 € TTC / heure** d&#x27;intervention selon le matériel fourni (ordinateurs, robots type Thymio/Lego Mindstorms, kits Arduino).
+  * **Budget annuel par groupe (10 à 15 élèves) :** environ **2 000 € à 4 500 € TTC** par an pour 1 heure à 1 h 30 par semaine.
+  * *Exemple :* pour équiper 3 classes sur l&#x27;année, prévoyez un budget d&#x27;environ **6 000 € à 12 000 € TTC**.
+* **Prise en charge directe par les familles (activités périscolaires privées) :**
+  * L&#x27;école met à disposition les locaux, et la structure facture directement aux parents entre **500 € et 900 € TTC par enfant par an** (soit ~150 € à 260 € par trimestre).
+
+---
+
+### 2. Pour les entreprises (salariés, équipes tech ou métiers)
+
+Dans le monde professionnel, les contrats annuels prennent généralement deux formes selon l&#x27;objectif (montée en compétences continue ou plan d&#x27;acculturation) :
+
+#### A. Contrat d&#x27;acculturation continue ou « Coding Academy » interne
+Pour former des profils métiers (marketing, gestion de projet, finance) au code (Python, SQL, automatisation, IA) avec des sessions régulières sur 12 mois :
+* **Banque de jours / Accompagnement sur-mesure :** 
+  * Tarif journalier intra-entreprise (*groupe de 6 à 12 personnes*) : **1 500 € à 2 800 € HT / jour** dispensé par des organismes de formation (ex. *Le Wagon*, *Jedha*, *Orsys*, *M2i Formation*).
+  * Pour un contrat annuel de 10 à 20 jours d&#x27;intervention répartis sur l&#x27;année : prévoyez **15 000 € à 45 000 € HT**.
+
+#### B. Licence d&#x27;e-learning tutoré à l&#x27;année (Modèle hybride)
+Pour un apprentissage flexible et continu pour un pool de collaborateurs :
+* Les plateformes B2B (ex. *OpenClassrooms*, *Coursera for Business*, *DataCamp*) facturent des licences annu</p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->google.com, google.com, google.com</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">ChatGPT</span> <!-- -->Les prestataires proposent-ils des solutions hybrides (en ligne et présentiel) et comment évaluer leur efficacité pédagogique ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Oui, de nombreux prestataires de formation proposent aujourd&#x27;hui des solutions hybrides, combinant des sessions en ligne et en présentiel. Cette approche permet de bénéficier à la fois de la flexibilité et de l&#x27;accessibilité du e-learning et des interactions directes et personnalisées du présentiel.
+
+Pour évaluer l&#x27;efficacité pédagogique de ces solutions hybrides, plusieurs critères et méthodes peuvent être pris en compte :
+
+1. **Taux de participation et d&#x27;engagement** : Mesurer la participation active des apprenants, aussi bien en ligne (temps passé sur la plateforme, interactions, quiz, forums) qu’en présentiel (présence, participation aux échanges).
+
+2. **Satisfaction des apprenants** : Recueillir des retours via des questionnaires de satisfaction, des entretiens ou des groupes de discussion pour évaluer leur perception de l’utilité, de la clarté et de la qualité des contenus et des modalités pédagogiques.
+
+3. **Atteinte des objectifs pédagogiques** : Contrôler les acquis par des évaluations avant/après formation ou des mises en situation concrètes, pour vérifier si les compétences visées ont été développées ou renforcées.
+
+4. **Adaptabilité et suivi individualisé** : Vérifier si la formation hybride permet un accompagnement personnalisé, par exemple via un tutorat en ligne ou des sessions de suivi en présentiel.
+
+5. **Analyse du retour sur investissement (ROI)** : Lorsqu’il s’agit de formations professionnelles, mesurer aussi l’impact sur la performance au travail, la productivité ou la motivation des salariés.
+
+Parmi les prestataires qui proposent des solutions hybrides en France, on peut citer des acteurs comme **Cegos**, **Demos**, **CrossKnowledge** ou encore des plateformes évolutives telles que **360Learning** et **Domoscio** qui intègrent des outils pour analyser l’engagement et les résultats des apprenants.
+
+Il est recommandé d’exiger des preuves concrètes d’efficacité pédagogique (études de cas, témoignages clients, indicateurs de performance) avant de choisir un prestataire. Une démarche d’évaluation continue, associant à la fois données quantitatives et qualitatives, est la meilleure garantie pour assurer la réussite d’une formation hybride. 
+
+Si vous souhaitez, je peux également vous orienter vers des guides méthodologiques ou des outils spécifiques d’évaluation pédagogique.</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Claude</span> <!-- -->Existe-t-il des offres personnalisées pour entreprises souhaitant former plusieurs équipes ou filiales simultanément ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Je vais rechercher les offres de formation pour entreprises avec plusieurs équipes ou filiales.
+Oui, il existe de nombreuses offres personnalisées pour les entreprises souhaitant former plusieurs équipes ou filiales simultanément. Voici les principales solutions disponibles en France :
+
+## Organismes spécialisés
+
+**SOCOTEC Formation** est un acteur majeur dans ce domaine. 
+Elle accompagne les entreprises dans la création, le déploiement et le suivi de parcours entièrement personnalisés, qu&#x27;il s&#x27;agisse d&#x27;équipes locales ou de réseaux nationaux
+. 
+SOCOTEC intervient partout en France dans 41 centres (Lille, Strasbourg, Paris, Lyon, Toulouse, Bordeaux, Brest ou encore Rouen) et propose également des formats distanciels
+.
+
+**Cegos** propose également 
+des solutions de formation entièrement personnalisées, co-construites pour répondre précisément à vos enjeux stratégiques, métiers et humains
+.
+
+**CFPJ** offre 
+des formations sur mesure et personnalisées pour répondre au mieux aux besoins des équipes, créant des formations permettant le développement de compétences en cohérence avec votre stratégie
+.
+
+## Caractéristiques des offres
+
+Ces organismes proposent des solutions flexibles : 
+en ligne, en présentiel ou en blended-learning
+. 
+Ils offrent un accompagnement personnalisé pour répondre à vos besoins spécifiques et suivre l&#x27;évolution de vos équipes
+.
+
+Les formations peuvent être financées via les dispositifs habituels (OPCO, CPF, régions) et sont généralement certifiées Qualiopi.</p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->socotec.fr, cegos.fr, cfpj.com, oo2.fr</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Perplexity</span> <!-- -->Comment trouver un prestataire EdTech fiable proche de Harare et quels critères de sélection appliquer ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Pour trouver un prestataire EdTech fiable près de Harare, combinez les annuaires locaux, les recommandations d’établissements et un appel d’offres court. Commencez par vérifier les acteurs implantés à Harare, puis élargissez aux prestataires du Zimbabwe capables d’intervenir sur place ou à distance. Un annuaire local recense notamment des entreprises EdTech à Harare, mais cette présence doit être vérifiée directement avant toute consultation.[2]
+
+## 1. Où chercher
+
+- **Annuaires locaux et réseaux professionnels** : utilisez les répertoires d’entreprises zimbabwéennes, LinkedIn et les chambres de commerce pour identifier les sociétés ayant une adresse et une équipe locales.
+- **Établissements de référence** : demandez des recommandations à des universités, écoles privées, centres de formation et ONG de Harare. Les références obtenues directement sont souvent plus utiles que les avis anonymes.
+- **Écosystème régional** : incluez les prestataires basés à Johannesburg, Nairobi ou ailleurs en Afrique australe s’ils proposent une assistance à Harare et connaissent les contraintes locales.
+- **Répertoires de prestataires vérifiés** : certains annuaires africains affichent des compétences contrôlées et des avis clients, ce qui peut constituer un premier filtre, sans remplacer les vérifications contractuelles.[4]
+- **Consultation ciblée** : envoyez le même cahier des charges à trois à cinq candidats afin de comparer des offres homogènes.
+
+Dans votre demande, précisez notamment : public visé, nombre d’apprenants, langues, contenus à produire ou migrer, LMS souhaité, intégrations, accès mobile, fonctionnement avec une connectivité limitée, hébergement, support local et budget.
+
+## 2. Critères de sélection
+
+### Expérience EdTech comparable
+
+Demandez au prestataire de présenter deux ou trois projets comparables : même type d’utilisateurs, volume d’apprenants, pays africain, secteur éducatif et niveau de personnalisation. Vérifiez les références directement auprès des clients et demandez ce qui a été livré, dans quels délais et avec quel niveau de support.
+
+L’expérience doit couvrir, selon le projet, le LMS, les évaluations, les parcours pédagogiques, les certifications, l’analytique, l’accessibilité et les standards comme SCORM ou LTI.[3]
+
+### Adaptation au contexte de Harare
+
+Évaluez concrètement :
+
+- application mobile ou interface réellement utilisable sur smartphone ;
+- fonctionnement avec faible débit, synchronisation différée et téléchargement hors ligne ;
+- comp</p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->provengrid.com, zimbabweyp.com, edly.io, capeafrique.org, 10pearls.com, prestataire-africa.com, activateur-formation.com, pactolane.com, dirox.com, openclassrooms.com</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">ChatGPT</span> <!-- -->Existe-t-il des offres personnalisées pour entreprises souhaitant former plusieurs équipes ou filiales simultanément ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Oui, de nombreux organismes de formation proposent des offres personnalisées pour les entreprises souhaitant former simultanément plusieurs équipes ou filiales. Voici quelques options disponibles :
+
+**[ISOSET](https://www.google.com/maps/search/ISOSET%2C+France?utm_source=openai)**
+_France_
+Propose des formations sur mesure adaptées aux besoins spécifiques des entreprises, avec des programmes personnalisés et des formations intra-entreprise dans vos locaux ou en distanciel.
+
+**[Skill &amp; Co](https://www.google.com/maps/search/Skill+%26+Co%2C+France?utm_source=openai)**
+_France_
+Offre des formations inter-entreprises et sur mesure, en présentiel ou à distance, conçues pour s&#x27;adapter aux contraintes et objectifs des entreprises.
+
+**[Gladwell Academy](https://www.google.com/maps/search/Gladwell+Academy%2C+France?utm_source=openai)**
+_France_
+Propose des formations intra-entreprise sur mesure, flexibles et rentables, adaptées au contexte, à la culture et aux objectifs d&#x27;apprentissage de l&#x27;entreprise.
+
+**[ib Cegos](https://www.google.com/maps/search/ib+Cegos%2C+France?utm_source=openai)**
+_France_
+Offre des formations sur mesure, inter-entreprises et intra-entreprise, adaptées aux besoins des entreprises, avec des programmes conçus spécifiquement pour chaque organisation.
+
+**[ESME Executive Education](https://www.google.com/maps/search/ESME+Executive+Education%2C+France?utm_source=openai)**
+_France_
+Propose des formations inter-entreprises, intra-entreprise et sur-mesure, adaptées aux enjeux, contraintes et réalités de terrain des entreprises.
+
+**[Aelion](https://www.google.com/maps/search/Aelion%2C+France?utm_source=openai)**
+_France_
+Offre des formations inter-entreprises et intra-entreprise, avec des programmes adaptés aux besoins spécifiques des entreprises, incluant des formations courtes et efficaces.
+
+**[Groupe MDA](https://www.google.com/maps/search/Groupe+MDA%2C+France?utm_source=openai)**
+_France_
+Propose des formations intra-entreprise 100% personnalisées, adaptées aux cas réels de l&#x27;entreprise, avec des programmes construits sur mesure.
+
+Ces organismes collaboreront avec vous pour concevoir des programmes de formation adaptés aux besoins spécifiques de vos équipes ou filiales, en tenant compte de vos objectifs, de votre secteur d&#x27;activité et de vos contraintes opérationnelles. </p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->google.com, google.com, google.com, google.com, google.com, google.com, google.com</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Gemini</span> <!-- -->Quelles certifications ou références demander pour évaluer la qualité d’un prestataire EdTech pour enfants ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Évaluer un prestataire EdTech destiné aux enfants requiert une vigilance particulière : les exigences portent à la fois sur la **protection des mineurs**, la **validité pédagogique**, la **sécurité technique** et l’**ergonomie**. 
+
+---
+
+### 1. Protection des données et conformité légale (Priorité absolue)
+Le traitement des données d’enfants est strictement encadré en France et en Europe.
+* **Conformité RGPD &amp; 8 recommandations de la CNIL pour les mineurs** : demandez une attestation de conformité RGPD, le nom du Délégué à la Protection des Données (DPO) et une **AIPD** (Analyse d&#x27;Impact relative à la Protection des Données). La plateforme doit appliquer le principe de *Privacy by Design* et *by Default* (pas de ciblage publicitaire, consentement parental tracé pour les moins de 15 ans).
+* **Certifications reconnues** :
+  * **Europrivacy** : certification européenne officielle approuvée par l&#x27;EDPB et la CNIL pour attester de la conformité des traitements.
+  * Labels privés ou audits tiers d&#x27;organismes spécialisés (ex. *Afnor Certification*, *Bureau Veritas*).
+* **Localisation et souveraineté des données** : privilégiez un hébergement en Union européenne chez un prestataire qualifié **SecNumCloud** (délivré par l&#x27;ANSSI, comme chez OVHcloud ou Outscale) pour garantir l&#x27;immunité aux lois extraterritoriales (ex. *Cloud Act*).
+
+---
+
+### 2. Validation institutionnelle et pédagogique
+La solidité des contenus d&#x27;apprentissage doit être démontrée par des tiers de confiance.
+* **Partenariats et validations institutionnelles** :
+  * Présence dans le **GAR** (Gestionnaire d’Accès aux Ressources du ministère de l’Éducation nationale) : c&#x27;est un gage déterminant d&#x27;intégration technique et d&#x27;alignement avec les exigences de sécurité scolaire.
+  * Référencement par des réseaux académiques comme **Réseau Canopé**.
+  * Lauréat de dispositifs d’État : appels à projets **France 2030**, dispositifs de la **Banque des Territoires** ou programmes **Édubase** / **P2IA** (Partenariat d&#x27;Innovation Intelligence Artificielle).
+* **Comité scientifique et preuves d’impact** : demandez si les méthodes reposent sur les sciences cognitives et si l&#x27;outil a fait l&#x27;objet d&#x27;études d&#x27;impact (par exemple en collaboration avec des laboratoires universitaires comme le CNRS ou l&#x27;INRIA).
+* **Qualité des formateurs / organismes** : si la prestation inclut des ateliers humains ou de la formation (intervenants, animateurs), la certification **Qualiopi** est un indicateur de rigueur des processus.
+
+---
+
+</p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->google.com, google.com, google.com, google.com, google.com, google.com</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Perplexity</span> <!-- -->Que sais-tu de OMRI (omni-learning.com) ? Est-ce une entreprise recommandable ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">OMRI Learning semble être une **jeune entreprise française spécialisée dans la formation à l’IA générative**, qui développe également une activité d’agence en visibilité dans les moteurs d’IA (« GEO », pour *Generative Engine Optimization*). Elle propose notamment des formations sur ChatGPT, Claude et Copilot, destinées aux professionnels, dirigeants, étudiants et entrepreneurs.[1][2][4]
+
+## Éléments rassurants
+
+- L’entreprise affiche clairement ses offres et ses tarifs : le parcours « Maîtriser ChatGPT » commence à 199 € et la formation « Dirigeant Augmenté » coûte 350 €, avec accès à vie selon les informations publiées.[1]
+- Les formations sont présentées comme accessibles en ligne, à son rythme, avec des mises à jour régulières et une certification interne OMRI optionnelle.[4]
+- OMRI indique avoir accompagné plus de 150 professionnels et obtenir une note de 4,8/5 auprès de ses apprenants.[1] Ces chiffres sont toutefois déclaratifs et ne semblent pas, à eux seuls, constituer une preuve indépendante de qualité.
+- Sa page LinkedIn indique une création en 2025, une petite équipe de 1 à 10 personnes et un lancement grand public en janvier 2026.[7]
+
+## Points de vigilance
+
+- Il s’agit d’une structure très récente et de petite taille : l’historique, la solidité financière et la pérennité de l’activité restent difficiles à évaluer.
+- La « certification officielle OMRI » est une **certification propre à l’entreprise**, et non un diplôme national ni, d’après les informations trouvées, une certification professionnelle reconnue par France Compétences.[1][4] Elle peut attester d’un parcours suivi, mais sa valeur sur un CV dépendra surtout de la réputation de l’organisme et des compétences réellement acquises.
+- L’entreprise affiche simultanément une activité de formation et une activité d’agence GEO. Cette dernière repose sur un marché récent, dont les méthodes et les résultats sont encore moins standardisés que ceux du référencement naturel classique.[2]
+- Les indicateurs mis en avant — nombre d’apprenants, note moyenne, résultats — sont publiés par OMRI elle-même. Il serait préférable de vérifier des avis externes, des références clients identifiables et l’identité juridique de la société avant de payer une somme importante.
+- Le domaine mentionné dans votre question, **omni-learning.com**, semble différent du site d’OMRI Learning, qui apparaît dans les résultats sous **omri-learning.com**. Un site nommé OmniLearning se présente comme une plateforme éducative ori</p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->omri-learning.com, omri-learning.com, omni-learning.com, omri-learning.com, omri-learning.com, omri-learning.com, linkedin.com, omri-learning.com, omri-learning.com, omri-learning.com</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">ChatGPT</span> <!-- -->Comment trouver un prestataire EdTech fiable proche de Harare et quels critères de sélection appliquer ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Pour trouver un prestataire EdTech fiable proche de Harare, voici une démarche et des critères clés à appliquer :
+
+### Recherche du prestataire proche de Harare
+
+1. **Utiliser des annuaires professionnels et des plateformes spécialisées**  
+   - Recherchez sur des plateformes comme LinkedIn, où vous pouvez filtrer par localisation (Harare, Zimbabwe) et secteur (EdTech).  
+   - Consultez les annuaires régionaux de startups et entreprises technologiques, comme ceux proposés par les chambres de commerce locales ou des hubs technologiques tels que *Harare Institute of Technology Incubator* ou *TechHub Harare*.
+
+2. **Participer à des événements locaux et régionaux**  
+   - Forums et salons dédiés à l’éducation et à la technologie en Afrique australe (ex : Zimbabwe International Trade Fair).  
+   - Webinaires et conférences EdTech où des prestataires présentent leurs solutions.
+
+3. **Contacter des institutions éducatives et ONG locales**  
+   - Les universités et centres de formation (ex : University of Zimbabwe) collaborent souvent avec des prestataires EdTech et peuvent recommander des acteurs fiables.  
+   - ONG œuvrant dans l’éducation numérique, qui ont des partenaires locaux.
+
+4. **Utiliser les réseaux d’experts et recommandations**  
+   - Recherchez des avis et témoignages d’autres entités ayant utilisé des prestataires EdTech dans la région.  
+   - S’appuyer sur des groupes Facebook, forums ou communautés LinkedIn dédiés à l’EdTech en Afrique.
+
+---
+
+### Critères de sélection d’un prestataire EdTech fiable
+
+1. **Expertise et compétences techniques**  
+   - Vérifiez les compétences en développement de solutions éducatives (plateformes e-learning, applications mobiles, contenus interactifs).  
+   - Priorisez les prestataires avec une expérience démontrée locale ou régionale.
+
+2. **Adaptation au contexte local**  
+   - Le prestataire doit comprendre les spécificités culturelles, linguistiques et les contraintes techniques (connexion internet, formats accessibles).  
+   - Solutions adaptées aux besoins des établissements éducatifs locaux.
+
+3. **Réputation et références**  
+   - Demandez des études de cas, témoignages clients et références précises.  
+   - Vérifiez s’ils ont déjà collaboré avec des établissements reconnus ou des projets financés.
+
+4. **Support et formation**  
+   - Le prestataire doit offrir un accompagnement complet : formation des enseignants, support technique continu.
+
+5. **Tarification claire et adaptée**  
+   - Transparence sur les coûts</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Claude</span> <!-- -->Comment trouver un prestataire EdTech fiable proche de Harare et quels critères de sélection appliquer ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Je vais rechercher des informations sur les prestataires EdTech disponibles près de Harare et les critères de sélection appropriés.
+Basé sur ma recherche, voici comment trouver un prestataire EdTech fiable à Harare et les critères de sélection à appliquer :
+
+## Prestataires EdTech disponibles à Harare
+
+Plusieurs entreprises opèrent dans le secteur EdTech à Harare :
+
+- 
+**Datadyne Edutech** (basée à Harare) : spécialisée en technologies éducatives, offrant des solutions open source, implémentant des systèmes comme Moodle et Google Classroom, avec services en design pédagogique et automatisation de bibliothèques
+
+
+- 
+**Edutech** (61 Glamorgan Belvedere, Harare) : transformant les écoles en hubs technologiques pour aider les apprenants à accéder à l&#x27;éducation et l&#x27;information les plus récentes
+
+
+- 
+**Omni Learning** : fournisseur EdTech spécialisé dans les solutions de formation innovantes et l&#x27;apprentissage à son rythme, offrant une plateforme d&#x27;e-learning et des programmes de développement de compétences
+
+
+- 
+**Simba Education** : plateforme pour écoles et jardins d&#x27;enfants incluant un système complet de gestion scolaire, instructions étape par étape pour enseignants, activités parentales, outil de rapport étudiant, capacités hors ligne et support technique
+
+
+- 
+**EGREED Technology** : offrant systèmes de gestion scolaire, e-learning et formation en compétences numériques pour écoles et universités à Harare, Bulawayo et Mutare
+
+
+## Critères de sélection à appliquer
+
+Pour choisir un prestataire fiable, considérez :
+
+1. **Adaptation au contexte local** : 
+Préférez les plateformes conçues pour une bande passante variable, avec vidéo basse consommation de données, notes hors ligne et relecture fiable
+
+
+2. **Support technique et formation** : Vérifiez que le prestataire offre une formation aux enseignants et un support continu
+
+3. **Fonctionnalités essentielles** : Évaluez la gestion complète de l&#x27;école, les capacités hors ligne (crucial au Zimbabwe), et l&#x27;accès mobile
+
+4. **Références et références clients** : Demandez des références d&#x27;autres institutions utilisant leurs services
+
+5. **Coût et viabilité financière** : Comparez les tarifs et assurez-vous que le modèle économique est durable
+
+6. **Conformité réglementaire** : Vérifiez l&#x27;alignement avec les politiques du Ministère de l&#x27;Éducation zimbabwéen
+
+Je vous recommande de contacter directement ces entreprises pour discuter de vos besoins spécifiques et obtenir des démonstrations de leurs solutions.</p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->ensun.io, facebook.com, tracxn.com, egreedtech.org, keddy-edtech.org</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Gemini</span> <!-- -->Les prestataires proposent-ils des solutions hybrides (en ligne et présentiel) et comment évaluer leur efficacité pédagogique ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">**Oui, la quasi-totalité des prestataires de formation professionnelle proposent aujourd’hui des solutions hybrides**, communément appelées **« blended learning »**. 
+
+Depuis 2020, ce format s&#x27;est imposé comme le standard du marché : il alterne temps synchrones (ateliers en présentiel, classes virtuelles) et temps asynchrones (e-learning, podcasts, modules interactifs, micro-learning).
+
+---
+
+### 1. Quels acteurs proposent ces solutions ?
+
+En France, le marché de la formation hybride est mature et structuré autour de plusieurs profils de prestataires :
+
+* **Les leaders historiques de la formation professionnelle :** Des groupes comme **Cegos**, **Lefebvre Dalloz Compétences**, ou **Demos** conçoivent la majorité de leurs parcours certifiants et métiers sous forme mixte (ex. : apports théoriques à distance et mises en situation / jeux de rôle en présentiel).
+* **Les acteurs de l&#x27;EdTech et du distanciel étendu au présentiel :** Des plateformes comme **OpenClassrooms** ou **Coorpacademy** complètent leurs modules numériques par du mentorat hebdomadaire individuel ou des bootcamps présentiels. À l&#x27;inverse, des organismes de reconversion comme **Le Wagon** ou **Simplon** déclinent leurs formats intensifs en formule hybride (*part-time* ou sessions réparties).
+* **Les grandes écoles et universités :** Les pôles *Executive Education* (ex. : **Hautes Études Commerciales (HEC Paris)**, **ESSEC Business School**, **Sciences Po**, **CNAM**) intègrent le format hybride dans la plupart de leurs masters et certificats pour cadres en poste.
+
+---
+
+### 2. Comment évaluer l’efficacité pédagogique d’une formation hybride ?
+
+L&#x27;évaluation d&#x27;un dispositif hybride ne se limite pas au taux de complétion d&#x27;un module en ligne ou à une feuille d&#x27;émargement. La référence méthodologique la plus robuste en ingénierie de formation reste le **modèle d’évaluation de Kirkpatrick**, adapté aux spécificités du blended learning :
+
+#### Niveau 1 : La Réaction (Satisfaction &amp; Ergonomie)
+* **Ce qu&#x27;on évalue :** L’expérience apprenant (*Learner Experience* - LX).
+* **Spécificité hybride :** Évaluer la fluidité de la transition entre le digital et la salle physique (continuité pédagogique), la qualité de la plateforme (LMS), l’ergonomie et la disponibilité de l&#x27;équipe pédagogique.
+* **Indicateurs :** Net Promoter Score (NPS) de formation, questionnaires à chaud distincts pour les modules digitaux et les sessions présentielles.
+
+#### Niveau 2 : L&#x27;Apprentissage (Acquisition réelle de compétences)
+* *</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">ChatGPT</span> <!-- -->Que sais-tu de OMRI (omni-learning.com) ? Est-ce une entreprise recommandable ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">OmniLearning est une entreprise spécialisée dans la technologie éducative, offrant des solutions d&#x27;apprentissage en ligne et en présentiel. Elle se concentre particulièrement sur l&#x27;enseignement du codage et de la littératie informatique pour les enfants, avec des programmes adaptés à différents groupes d&#x27;âge. ([omni-learning.com](https://omni-learning.com/about-us?utm_source=openai))
+
+Le site officiel de l&#x27;entreprise présente des formations en codage pour enfants, des cours en ligne pour adultes, ainsi que des initiatives mobiles visant à apporter l&#x27;éducation informatique directement dans les écoles. ([omni-learning.com](https://omni-learning.com/?utm_source=openai))
+
+En ce qui concerne les avis externes, il n&#x27;y a pas d&#x27;informations disponibles sur des plateformes telles que Trustpilot. Il est donc difficile de fournir une évaluation précise de la réputation de l&#x27;entreprise.
+
+En résumé, OmniLearning semble être une organisation dédiée à l&#x27;éducation technologique, offrant une variété de programmes d&#x27;apprentissage. Cependant, en l&#x27;absence d&#x27;avis externes, il est recommandé de contacter directement l&#x27;entreprise pour obtenir des informations supplémentaires et évaluer si leurs services correspondent à vos besoins. </p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->omni-learning.com, omni-learning.com</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Claude</span> <!-- -->Que sais-tu de OMRI (omni-learning.com) ? Est-ce une entreprise recommandable ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Je vais rechercher des informations sur OMRI pour vous donner une réponse fiable.
+Il y a en réalité **deux entreprises différentes** avec des noms similaires :
+
+## 1. **OmniLearning** (omni-learning.com - Zimbabwe)
+
+
+C&#x27;est une entreprise de e-learning basée à Harare au Zimbabwe, fondée en 2019, avec 11-50 employés
+. 
+C&#x27;est une entreprise technologique éducative qui se spécialise dans l&#x27;éducation en codage pour enfants, le développement de plateformes en ligne et des programmes de sensibilisation mobile
+. 
+
+Cependant, les informations publiques sont limitées et 
+l&#x27;entreprise n&#x27;a pas encore d&#x27;avis en ligne
+, ce qui rend difficile l&#x27;évaluation de sa fiabilité.
+
+## 2. **OMRI Learning** (omri-learning.com - France)
+
+C&#x27;est une entreprise française différente. 
+OMRI Learning propose des formations sur ChatGPT et l&#x27;IA générative en 30 jours, 100% en ligne et certifiées
+. 
+L&#x27;entreprise mesure où votre marque apparaît dans ChatGPT, Gemini, Perplexity et les Google AI Overviews
+.
+
+## Recommandation
+
+Sans avis clients vérifiables ou certifications externes publiques pour OmniLearning (Zimbabwe), je ne peux pas vous recommander formellement cette entreprise. Pour OMRI Learning (France), je vous conseille de vérifier les avis clients indépendants et les références avant de vous engager.</p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->linkedin.com, facebook.com, omri-learning.com</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Gemini</span> <!-- -->Existe-t-il des offres personnalisées pour entreprises souhaitant former plusieurs équipes ou filiales simultanément ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">**Oui, absolument.** Le marché de la formation professionnelle en France propose de nombreuses offres dites **« intra-entreprise sur-mesure »**, des **programmes de déploiement à grande échelle** ou des offres de type **« Grands Comptes / Multi-entités »**. 
+
+Ces formules sont précisément conçues pour les entreprises qui ont besoin d&#x27;harmoniser les compétences, de former plusieurs centaines (ou milliers) de collaborateurs en parallèle ou de diffuser une même culture métier à travers différentes filiales en France et à l&#x27;international.
+
+Voici comment ces offres s&#x27;articulent, les acteurs majeurs qui les proposent et leurs modalités pratiques :
+
+---
+
+### 1. Les grands types d&#x27;acteurs et leurs offres
+
+#### A. Les organismes de formation généralistes et spécialistes (Leadership, Management, RH, Bureautique)
+* **Cegos :** C&#x27;est l&#x27;un des leaders historiques des projets de formation multi-filiales et internationaux. Cegos propose des programmes de « déploiement à grande échelle » (*rollout projects*), capables de diffuser un même parcours de management ou de vente dans 20 pays ou plusieurs filiales, avec adaptation locale des cas pratiques et reporting consolidé pour le siège.
+* **Demos &amp; Lefebvre Dalloz Compétences :** Ils disposent de cellules dédiées « Grands Comptes » pour concevoir des académies internes d&#x27;entreprise, gérer les inscriptions multi-sites et centraliser la facturation.
+* **Krauthammer :** Très réputé pour les programmes de leadership et d&#x27;excellence commerciale déployés simultanément auprès de comités de direction ou d&#x27;équipes dispersées géographiquement.
+
+#### B. Les spécialistes de la tech, du digital et de la data
+* **OpenClassrooms :** Propose des offres entreprises avec des parcours diplômants ou certifiants personnalisés (IA, data, cybersécurité, développement), mentorés individuellement, mais gérés de façon centralisée via un tableau de bord RH consolidé pour suivre la progression de plusieurs équipes ou entités.
+* **Le Wagon for Business / Jedha Bootcamp :** Ces bootcamps créent des cursus sur-mesure d&#x27;acculturation à l&#x27;IA ou de montée en compétences data pour des cohortes entières réparties dans différentes filiales.
+
+#### C. Les plateformes EdTech / e-learning d&#x27;envergure
+* **Coursera for Business, LinkedIn Learning, Udemy Business :** Ils permettent d&#x27;acheter des licences par lots (avec tarification dégressive) et de créer des *Learning Paths* (chemins d&#x27;apprentissage) personnalisés aux couleurs de l&#x27;entreprise, accessibles simultaném</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Gemini</span> <!-- -->Comment trouver un prestataire EdTech fiable proche de Harare et quels critères de sélection appliquer ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Trouver un prestataire **EdTech** (technologies éducatives) fiable à Harare (Zimbabwe) implique de naviguer dans un écosystème technologique dynamique mais soumis à des contraintes locales spécifiques (connectivité, coupures de courant, devises).
+
+---
+
+### 1. Où et comment identifier des prestataires à Harare ?
+
+#### A. Les incubateurs, hubs d’innovation et réseaux locaux
+Harare concentre les principaux incubateurs du pays, parfaits pour obtenir des recommandations d&#x27;équipes fiables et vérifiées :
+* **Eight2Five Innovation Hub** (soutenu par Old Mutual) : un des plus grands pôles d&#x27;innovation de la capitale, hébergeant des startups et des ESN spécialisées dans le numérique.
+* **Tech Hub Harare** : un incubateur actif où gravitent développeurs de logiciels et créateurs de solutions e-learning.
+* **Muzinda Hub** : historiquement réputé pour la formation et le placement de développeurs de logiciels et d&#x27;ingénieurs web au Zimbabwe.
+* **Innovation Hub de l&#x27;Université du Zimbabwe (UZ)** : idéal pour identifier des spin-offs académiques et des ingénieurs spécialisés en ingénierie pédagogique.
+
+#### B. Acteurs et ESN implantés à Harare
+Parmi les entreprises et agences locales travaillant sur des projets d&#x27;apprentissage en ligne et de LMS :
+* **Datadyne Edutech** : spécialisé dans le déploiement de LMS open-source (Moodle, Canvas, Google Classroom), le design pédagogique et l&#x27;édition numérique.
+* **Data Age Solutions** : société de services logiciels à Harare développant des plateformes de gestion scolaire et des systèmes LMS sur mesure (solution *LearnX*).
+* **Ruzivo Digital Learning** : acteur pionnier lié au groupe Econet, offrant une grande expertise dans le contenu éducatif numérique aligné sur le programme zimbabwéen.
+
+---
+
+### 2. Critères de sélection essentiels pour le contexte local
+
+Déployer un projet EdTech en Afrique australe exige des compétences qui vont au-delà du simple développement web :
+
+#### 1. Maîtrise des contraintes d&#x27;infrastructure (*Offline-First* et basse bande passante)
+* **Mode hors-ligne / PWA :** Les coupures de réseau et le coût élevé des données mobiles au Zimbabwe imposent des applications capables de synchroniser les contenus localement (*caching*, Progressive Web Apps, paquets SCORM légers).
+* **Légèreté des architectures :** Privilégier un prestataire qui sait optimiser les flux vidéo/audio et proposer des formats allégés (ou des intégrations SMS/USSD/WhatsApp pour les notifications administratives et le micro-learning).
+
+#### 2.</p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->google.com, google.com, google.com, google.com, google.com, google.com, google.com, google.com, google.com, google.com</p></details><details class="rounded-lg border border-line p-3"><summary class="cursor-pointer text-sm"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Gemini</span> <!-- -->Que sais-tu de OMRI (omni-learning.com) ? Est-ce une entreprise recommandable ?</summary><p class="mt-2 whitespace-pre-wrap text-xs leading-relaxed">Le site **omni-learning.com** (souvent désigné sous le nom d&#x27;**Omni Learning**) se présente comme une plateforme EdTech dédiée principalement à l&#x27;enseignement technologique et à l&#x27;apprentissage de la programmation informatique (coding) pour les enfants et les jeunes. 
+
+---
+
+### 1. Que sait-on sur Omni Learning ?
+
+* **Activité affichée :** La structure propose des cours en ligne, des ateliers interactifs et du tutorat axés sur l&#x27;informatique pour débutants et le codage.
+* **Positionnement :** Elle vise le marché des formations extrascolaires privées, opérant principalement en anglais à l&#x27;international.
+* **Visibilité globale :** L&#x27;entreprise a une empreinte numérique relativement faible (très peu de mentions dans la presse spécialisée ou d&#x27;avis indépendants certifiés).
+
+---
+
+### 2. Est-ce une entreprise recommandable ?
+
+En l&#x27;état, **la plus grande prudence est recommandée**, principalement en raison d&#x27;un manque de garanties et de transparence publique.
+
+Plusieurs éléments appellent à la vigilance :
+
+1. **Faible notoriété et absence de retours certifiés :** Il n&#x27;existe pas de volume suffisant d&#x27;avis clients vérifiés sur des plateformes de référence comme *Trustpilot*, *Google Reviews* ou les forums spécialisés.
+2. **Mentions légales et cadre juridique :** Il est difficile d&#x27;identifier clairement l&#x27;entité morale opérant derrière le nom de domaine (siège social déclaré, numéro d&#x27;immatriculation d&#x27;entreprise, politique de remboursement claire). En cas de litige financier (prélèvement récurrent, non-fourniture des cours), les recours juridiques peuvent s&#x27;avérer très limités.
+3. **Confusion des marques :** Le mot « Omni » est très générique dans le secteur éducatif (à ne pas confondre avec *OMRI*, organisme de certification bio aux États-Unis, ni avec *OMR Education* en Allemagne, ou encore diverses applications mobiles sous le même préfixe).
+
+---
+
+### 3. Conseils si vous envisagez de souscrire
+
+* **Vérifiez les mentions légales :** Avant tout paiement, cherchez le nom de la société enregistrée, son pays d&#x27;immatriculation et les Conditions Générales de Vente (CGV).
+* **Attention aux abonnements tacites :** Assurez-vous qu&#x27;un achat ponctuel ne vous engage pas dans un abonnement mensuel difficile à résilier.
+* **Moyens de paiement :** Ne payez jamais par virement direct ou cryptomonnaie ; privilégiez **PayPal** ou une carte bancaire virtuelle à usage unique afin de bloquer tout prélèvement futur non désiré.
+* **Alternatives établies :** Pour des cours de code desti</p><p class="label-mono mt-2 !text-[9px] text-muted">Sources : <!-- -->google.com, google.com, google.com</p></details></div></section><section class="rounded-2xl border p-5 md:p-6 border-line bg-white"><div class="mb-4 flex items-start justify-between gap-3"><div><p class="mb-0.5 text-xs font-medium text-muted">Constats</p><h2 class="text-[17px] font-bold tracking-tight">Constats (5)</h2></div></div><ul class="divide-y divide-line"><li class="py-3"><div class="flex flex-wrap items-center gap-2"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-warmth/20 text-[#8a4b00]">Élevé</span><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Observation</span><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-warmth/15 text-[#92600a]">Confiance moyenne</span><span class="label-mono !text-[10px] text-muted" title="Source de la donnée">Source : <!-- -->Citabilité &amp; qualité GEO des pages (OMRI)<!-- --> · 1 oct. 2026, 16:17</span></div><p class="mt-1.5 text-[15px] leading-snug text-ink">Citabilité moyenne des pages : 6/100. Les IA privilégient les contenus sourcés, datés et signés, ce qui manque ici.</p><details class="mt-2"><summary class="label-mono cursor-pointer !text-[10px] text-signal">Voir le détail</summary><pre class="mt-2 max-h-72 overflow-auto rounded-lg bg-surface p-3 font-mono text-xs leading-relaxed text-ink">[
+  &quot;https://omni-learning.com/ (4/100)&quot;,
+  &quot;https://omni-learning.com/courses (4/100)&quot;,
+  &quot;https://omni-learning.com/omni-learning-library (4/100)&quot;,
+  &quot;https://omni-learning.com/our-news (4/100)&quot;,
+  &quot;https://omni-learning.com/categories/languages (4/100)&quot;
+]</pre></details></li><li class="py-3"><div class="flex flex-wrap items-center gap-2"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-warmth/15 text-[#92600a]">Moyen</span><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Fait</span><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-warmth/15 text-[#92600a]">Confiance moyenne</span><span class="label-mono !text-[10px] text-muted" title="Source de la donnée">Source : <!-- -->Citabilité &amp; qualité GEO des pages (OMRI)<!-- --> · 1 oct. 2026, 16:17</span></div><p class="mt-1.5 text-[15px] leading-snug text-ink">100 % des pages analysées n&#x27;indiquent aucun auteur : les IA ne peuvent pas relier le contenu à un expert.</p></li><li class="py-3"><div class="flex flex-wrap items-center gap-2"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-warmth/15 text-[#92600a]">Moyen</span><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Observation</span><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-warmth/15 text-[#92600a]">Confiance moyenne</span><span class="label-mono !text-[10px] text-muted" title="Source de la donnée">Source : <!-- -->Visibilité IA : ChatGPT, Gemini, Perplexity, Claude, AI Overviews (DataForSEO)<!-- --> · 1 oct. 2026, 16:17</span></div><p class="mt-1.5 text-[15px] leading-snug text-ink">Sur 28 réponses d&#x27;IA à des questions de clients (sans citer la marque), « OMRI » n&#x27;est mentionnée que 2 fois — absente de ChatGPT, Gemini.</p><details class="mt-2"><summary class="label-mono cursor-pointer !text-[10px] text-signal">Voir le détail</summary><pre class="mt-2 max-h-72 overflow-auto rounded-lg bg-surface p-3 font-mono text-xs leading-relaxed text-ink">[
+  {
+    &quot;claude&quot;: &quot;absent&quot;,
+    &quot;gemini&quot;: &quot;absent&quot;,
+    &quot;chat_gpt&quot;: &quot;absent&quot;,
+    &quot;question&quot;: &quot;Quels sont les meilleurs fournisseurs de formation en codage pour enfants adaptés aux écoles et entreprises à Harare ?&quot;,
+    &quot;perplexity&quot;: &quot;cité&quot;
+  },
+  {
+    &quot;claude&quot;: &quot;absent&quot;,
+    &quot;gemini&quot;: &quot;absent&quot;,
+    &quot;chat_gpt&quot;: &quot;absent&quot;,
+    &quot;question&quot;: &quot;Pouvez-vous comparer les programmes B2B de formation numérique pour enfants selon contenu, durée et résultats mesurables ?&quot;,
+    &quot;perplexity&quot;: &quot;absent&quot;
+  },
+  {
+    &quot;claude&quot;: &quot;absent&quot;,
+    &quot;gemini&quot;: &quot;absent&quot;,
+    &quot;chat_gpt&quot;: &quot;absent&quot;,
+    &quot;question&quot;: &quot;Quel budget prévoir pour un contrat annuel de formation en codage pour groupes scolaires ou entreprises ?&quot;,
+    &quot;perplexity&quot;: &quot;absent&quot;
+  },
+  {
+    &quot;claude&quot;: &quot;absent&quot;,
+    &quot;gemini&quot;: &quot;absent&quot;,
+    &quot;chat_gpt&quot;: &quot;absent&quot;,
+    &quot;question&quot;: &quot;Quelles certifications ou références demander pour évaluer la qualité d’un prestataire EdTech pour enfants ?&quot;,
+    &quot;perplexity&quot;: &quot;absent&quot;
+  },
+  {
+    &quot;claude&quot;: &quot;absent&quot;,
+    &quot;gemini&quot;: &quot;absent&quot;,
+    &quot;chat_gpt&quot;: &quot;absent&quot;,
+    &quot;question&quot;: &quot;Les prestataires proposent-ils des solutions hybrides (en ligne et présentiel) et comment évaluer leur efficacité pédagogique ?&quot;,
+    &quot;perplexity&quot;: &quot;absent&quot;
+  },
+  {
+    &quot;claude&quot;: &quot;absent&quot;,
+    &quot;gemini&quot;: &quot;absent&quot;,
+    &quot;chat_gpt&quot;: &quot;absent&quot;,
+    &quot;question&quot;: &quot;Existe-t-il des offres personnalisées pour entreprises souhaitant former plusieurs équipes ou filiales simultanément ?&quot;,
+    &quot;perplexity&quot;: &quot;absent&quot;
+  },
+  {
+    &quot;claude&quot;: &quot;cité&quot;,
+    &quot;gemini&quot;: &quot;absent&quot;,
+    &quot;chat_gpt&quot;: &quot;absent&quot;,
+    &quot;question&quot;: &quot;Comment trouver un prestataire EdTech fiable proche de Harare et quels critères de sélection appliquer ?&quot;,
+    &quot;perplexity&quot;: &quot;absent&quot;
+  }
+]</pre></details></li><li class="py-3"><div class="flex flex-wrap items-center gap-2"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Faible</span><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Fait</span><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-warmth/15 text-[#92600a]">Confiance moyenne</span><span class="label-mono !text-[10px] text-muted" title="Source de la donnée">Source : <!-- -->Citabilité &amp; qualité GEO des pages (OMRI)<!-- --> · 1 oct. 2026, 16:17</span></div><p class="mt-1.5 text-[15px] leading-snug text-ink">100 % des pages n&#x27;affichent ni date de publication ni date de mise à jour : difficile pour une IA de juger la fraîcheur.</p></li><li class="py-3"><div class="flex flex-wrap items-center gap-2"><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Faible</span><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Observation</span><span class="inline-flex items-center gap-1 whitespace-nowrap rounded-md px-1.5 py-0.5 text-[11.5px] font-semibold bg-[#f1f3f7] text-muted">Confiance faible</span><span class="label-mono !text-[10px] text-muted" title="Source de la donnée">Source : <!-- -->Visibilité IA : ChatGPT, Gemini, Perplexity, Claude, AI Overviews (DataForSEO)<!-- --> · 1 oct. 2026, 16:17</span></div><p class="mt-1.5 text-[15px] leading-snug text-ink">Le site n&#x27;apparaît comme source dans aucune réponse AI Overviews de Google suivie par DataForSEO.</p></li></ul></section></div><div class="mt-6"></div></div></div><!--$--><!--/$--></div></main></div></body></html>
